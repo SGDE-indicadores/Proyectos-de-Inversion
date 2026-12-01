@@ -1,9 +1,9 @@
 window.DATOS_INVERSION = {
- "fecha_corte": "2026-11-30",
- "fecha_corte_texto": "30 de noviembre de 2026",
+ "fecha_corte": "2026-12-01",
+ "fecha_corte_texto": "01 de diciembre de 2026",
  "corte_avance_fisico": "III trimestre 2026",
  "ejercicio_fiscal": 2026,
- "generado": "2026-12-01 16:10",
+ "generado": "2026-12-01 16:42",
  "proyectos": [
   {
    "nombre": "MECANISMO PARA EL FORTALECIMIENTO DE CAPACIDADES Y POTENCIALIDADES PARA LA JUVENTUD JÓVENES EN ACCIÓN",
