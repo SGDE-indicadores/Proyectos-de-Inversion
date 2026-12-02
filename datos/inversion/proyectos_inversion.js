@@ -1,9 +1,9 @@
 window.DATOS_INVERSION = {
- "fecha_corte": "2026-12-01",
- "fecha_corte_texto": "01 de diciembre de 2026",
+ "fecha_corte": "2026-12-02",
+ "fecha_corte_texto": "02 de diciembre de 2026",
  "corte_avance_fisico": "III trimestre 2026",
  "ejercicio_fiscal": 2026,
- "generado": "2026-12-01 16:42",
+ "generado": "2026-12-02 10:57",
  "proyectos": [
   {
    "nombre": "MECANISMO PARA EL FORTALECIMIENTO DE CAPACIDADES Y POTENCIALIDADES PARA LA JUVENTUD JÓVENES EN ACCIÓN",
@@ -70,48 +70,6 @@ window.DATOS_INVERSION = {
    ]
   },
   {
-   "nombre": "PROYECTO DE GESTIÓN DEL SUBSISTEMA DE EMPLEO EN EL SERVICIO PÚBLICO",
-   "cup": "113150000.0000.388033",
-   "objetivo": "Implementar planes de desvinculación en las instituciones de la Función Ejecutiva, otras funciones del Estado y entidades creadas por la Constitución o la ley",
-   "monto_total": 1918278698.33,
-   "fecha_inicio": "2023-01-01",
-   "fecha_fin": "2026-12-31",
-   "ejecutado_historico": 704002141.93,
-   "pct_ejecucion_historica": 36.7,
-   "avance_fisico": 50.47,
-   "codificado": 9240775.79,
-   "certificado": 0.0,
-   "compromiso": 500256.81,
-   "devengado": 500256.81,
-   "disponible": 29906.48,
-   "pct_ejecucion": 5.41,
-   "grupos_gasto": [
-    {
-     "grupo": "71",
-     "descripcion": "Gastos en personal para inversión",
-     "codificado": 9238613.77,
-     "devengado": 498094.79
-    },
-    {
-     "grupo": "99",
-     "descripcion": "Otros pasivos",
-     "codificado": 2162.02,
-     "devengado": 2162.02
-    }
-   ],
-   "logros": [
-    "4.686 ex servidores o ex trabajadores beneficiados por un monto de $229.841.799,89, desglosados de la siguiente manera:\n\nMinisterio de Educación, Deporte y Cultura\nEfectivo: USD 51.458.296,17 — 1.218 beneficiarios\nBonos del Estado: USD 114.133.877,50 — 2.275 beneficiarios\n\nMinisterio de Salud Pública\nEfectivo: USD 28.792.396,22 — 477 beneficiarios\nBonos del Estado: USD 2.265.600,00 — 44 beneficiarios\n\nOtras instituciones del PGE\nEfectivo: USD 11.613.412,50 — 216 beneficiarios\nBonos del Estado: USD 21.578.217,50 — 456 beneficiarios"
-   ],
-   "nudos": [
-    "Limitada asignación presupuestaria causa retrasos en el pago de la compensación jubilar. La deuda total pendiente alcanza aproximadamente USD 635.241.205,60 para 13.387 beneficiarios (corte 05 de octubre de 2026).",
-    "El proyecto “Gestión del Subsistema de Empleo en el Servicio Público”, cuenta con dictamen de prioridad hasta el año 2026; por lo que, de no contar con un nuevo proyecto de inversión no se garantizaría la continuidad del pago de las compensaciones jubilares"
-   ],
-   "acciones": [
-    "El Ministerio de Trabajo y Desarrollo Humano mantiene gestiones permanentes ante el Ministerio de Desarrollo Económico y Productivo para lograr la asignación de un presupuesto superior al de ejercicios fiscales anteriores, con el propósito de ampliar la cobertura de beneficiarios, reducir la deuda acumulada, garantizar la sostenibilidad y continuidad de los pagos correspondientes a la compensación jubilar.",
-    "Con el propósito de dar continuidad al pago de las compensaciones jubilares, se realizan gestiones internas para reorientar los saldos no ejecutados de los proyectos de inversión hacia el Proyecto “Gestión del Subsistema de Empleo en el Servicio Público”, por un monto de USD 4.198.569,50, a fin de disponer de los recursos necesarios para atender estas obligaciones."
-   ]
-  },
-  {
    "nombre": "E.D.A.S - ENVEJECIMIENTO DIGNO ACTIVO Y SALUDABLE VIVIR CON SENTIDO ENVEJECER CON DIGNIDAD",
    "cup": "102800000.0000.391036",
    "objetivo": "Fortalecer la capacidad institucional, técnica y profesional del Estado ecuatoriano para responder de manera integral y sostenible al acelerado proceso de envejecimiento poblacional, garantizando la cobertura, calidad y equidad territorial de los servicios gerontológicos, con el fin de reducir la vulnerabilidad y asegurar el ejercicio pleno de los derechos de las personas adultas mayores.",
@@ -122,17 +80,17 @@ window.DATOS_INVERSION = {
    "pct_ejecucion_historica": 0.0,
    "avance_fisico": 41.12,
    "codificado": 8480060.99,
-   "certificado": 424128.83,
-   "compromiso": 6878023.54,
-   "devengado": 5928079.07,
-   "disponible": 1176335.94,
-   "pct_ejecucion": 69.91,
+   "certificado": 412333.14,
+   "compromiso": 6864478.61,
+   "devengado": 5956363.89,
+   "disponible": 1176017.8,
+   "pct_ejecucion": 70.24,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 4392030.5,
-     "devengado": 3430410.67
+     "devengado": 3430728.81
     },
     {
      "grupo": "73",
@@ -144,12 +102,12 @@ window.DATOS_INVERSION = {
      "grupo": "78",
      "descripcion": "Transferencias y donaciones para inversión",
      "codificado": 4071142.89,
-     "devengado": 2492615.39
+     "devengado": 2520582.07
     }
    ],
    "logros": [
     "Según fuente infoDH con corte a septiembre de 2026 el proyecto E.D.A.S. brinda atención integral a 54.398 Personas Adultas Mayores (PAM), priorizando a quienes se encuentran en situación de pobreza, extrema pobreza y vulnerabilidad, mediante unidades de atención directa y convenios de cooperación técnica y económica, promoviendo la equidad territorial, la reducción de brechas de cobertura y atención, y el ejercicio efectivo de los derechos de esta población prioritaria.",
-    "Al 31 de julio de 2026, el proyecto registró una ejecución presupuestaria del 47%. No obstante, como resultado del proceso de fusión Ministerial y la actualización de la codificación presupuestaria, al 30 de noviembre de 2026 la ejecución se sitúa en el 69,91%."
+    "Al 31 de julio de 2026, el proyecto registró una ejecución presupuestaria del 47%. No obstante, como resultado del proceso de fusión Ministerial y la actualización de la codificación presupuestaria, al 30 de noviembre de 2026 la ejecución se sitúa en el 70,24%."
    ],
    "nudos": [
     "Limitación en la asignación presupuestaria: La asignación de recursos no cubrió la totalidad de los componentes previstos en el proyecto, condicionando su ejecución integral.",
@@ -174,16 +132,16 @@ window.DATOS_INVERSION = {
    "avance_fisico": 74.39,
    "codificado": 8192676.15,
    "certificado": 5000.0,
-   "compromiso": 5846895.56,
-   "devengado": 5846895.56,
-   "disponible": 2334995.71,
-   "pct_ejecucion": 71.37,
+   "compromiso": 5857957.85,
+   "devengado": 5857957.85,
+   "disponible": 2329718.3,
+   "pct_ejecucion": 71.5,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 8131925.15,
-     "devengado": 5846895.56
+     "devengado": 5857957.85
     },
     {
      "grupo": "73",
@@ -223,8 +181,8 @@ window.DATOS_INVERSION = {
    "pct_ejecucion_historica": 0.0,
    "avance_fisico": 7.34,
    "codificado": 6763969.72,
-   "certificado": 530154.21,
-   "compromiso": 3763601.55,
+   "certificado": 519061.9,
+   "compromiso": 3774693.86,
    "devengado": 1985577.79,
    "disponible": 2470213.96,
    "pct_ejecucion": 29.36,
@@ -271,8 +229,8 @@ window.DATOS_INVERSION = {
    "pct_ejecucion_historica": 0.0,
    "avance_fisico": 23.05,
    "codificado": 4600665.1,
-   "certificado": 248412.62,
-   "compromiso": 3734120.97,
+   "certificado": 242693.62,
+   "compromiso": 3739839.97,
    "devengado": 2371621.1,
    "disponible": 618131.51,
    "pct_ejecucion": 51.55,
@@ -323,8 +281,8 @@ window.DATOS_INVERSION = {
    "pct_ejecucion_historica": 0.66,
    "avance_fisico": 6.74,
    "codificado": 4088622.47,
-   "certificado": 1291180.9,
-   "compromiso": 787138.42,
+   "certificado": 1282411.0,
+   "compromiso": 795908.32,
    "devengado": 118833.37,
    "disponible": 2010303.15,
    "pct_ejecucion": 2.91,
@@ -423,11 +381,11 @@ window.DATOS_INVERSION = {
    "pct_ejecucion_historica": 0.41,
    "avance_fisico": 21.49,
    "codificado": 1699716.49,
-   "certificado": 378332.1,
-   "compromiso": 732460.68,
-   "devengado": 723986.68,
+   "certificado": 378252.1,
+   "compromiso": 732540.68,
+   "devengado": 724306.68,
    "disponible": 588283.71,
-   "pct_ejecucion": 42.59,
+   "pct_ejecucion": 42.61,
    "grupos_gasto": [
     {
      "grupo": "71",
@@ -439,7 +397,7 @@ window.DATOS_INVERSION = {
      "grupo": "73",
      "descripcion": "Bienes y servicios para inversión",
      "codificado": 631325.31,
-     "devengado": 7892.05
+     "devengado": 8212.05
     },
     {
      "grupo": "84",
@@ -553,11 +511,11 @@ window.DATOS_INVERSION = {
    "pct_ejecucion_historica": 94.56,
    "avance_fisico": 80.45,
    "codificado": 663247.66,
-   "certificado": 0.0,
+   "certificado": 13164.22,
    "compromiso": 15753.52,
-   "devengado": 2326.11,
-   "disponible": 647494.14,
-   "pct_ejecucion": 0.35,
+   "devengado": 15753.52,
+   "disponible": 634329.92,
+   "pct_ejecucion": 2.38,
    "grupos_gasto": [
     {
      "grupo": "78",
@@ -569,7 +527,7 @@ window.DATOS_INVERSION = {
      "grupo": "99",
      "descripcion": "Otros pasivos",
      "codificado": 394094.99,
-     "devengado": 2326.11
+     "devengado": 15753.52
     }
    ],
    "logros": [],
@@ -580,6 +538,48 @@ window.DATOS_INVERSION = {
    "acciones": [
     "Pago de arrastres de convenios, egreso de personal y contrato de mantenimiento del centro infanto juvenil femenino de Guayaquil",
     "Centro Infanto Juvenil Femenino Guayaquil: Contrato inmerso en el Proceso de Mediación Nro. 0788-DNCM-2025-QUI. Se remitió el expediente del proceso certificado a la Coordinación de Asesoría Jurídica para la revisión y emisión del informe jurídico. / Se encuentra en trámite la elaboración del acto administrativo para designación de administrador de contrato./ Actualmente, se cuenta con la disponibilidad de recursos confirmada por el MEF y su inclusión autorizada por Presidencia en el Plan Anual de Inversión (PAI)."
+   ]
+  },
+  {
+   "nombre": "PROYECTO DE GESTIÓN DEL SUBSISTEMA DE EMPLEO EN EL SERVICIO PÚBLICO",
+   "cup": "113150000.0000.388033",
+   "objetivo": "Implementar planes de desvinculación en las instituciones de la Función Ejecutiva, otras funciones del Estado y entidades creadas por la Constitución o la ley",
+   "monto_total": 1918278698.33,
+   "fecha_inicio": "2023-01-01",
+   "fecha_fin": "2026-12-31",
+   "ejecutado_historico": 704002141.93,
+   "pct_ejecucion_historica": 36.7,
+   "avance_fisico": 50.47,
+   "codificado": 530163.29,
+   "certificado": 0.0,
+   "compromiso": 500256.81,
+   "devengado": 500256.81,
+   "disponible": 29906.48,
+   "pct_ejecucion": 94.36,
+   "grupos_gasto": [
+    {
+     "grupo": "71",
+     "descripcion": "Gastos en personal para inversión",
+     "codificado": 528001.27,
+     "devengado": 498094.79
+    },
+    {
+     "grupo": "99",
+     "descripcion": "Otros pasivos",
+     "codificado": 2162.02,
+     "devengado": 2162.02
+    }
+   ],
+   "logros": [
+    "4.686 ex servidores o ex trabajadores beneficiados por un monto de $229.841.799,89, desglosados de la siguiente manera:\n\nMinisterio de Educación, Deporte y Cultura\nEfectivo: USD 51.458.296,17 — 1.218 beneficiarios\nBonos del Estado: USD 114.133.877,50 — 2.275 beneficiarios\n\nMinisterio de Salud Pública\nEfectivo: USD 28.792.396,22 — 477 beneficiarios\nBonos del Estado: USD 2.265.600,00 — 44 beneficiarios\n\nOtras instituciones del PGE\nEfectivo: USD 11.613.412,50 — 216 beneficiarios\nBonos del Estado: USD 21.578.217,50 — 456 beneficiarios"
+   ],
+   "nudos": [
+    "Limitada asignación presupuestaria causa retrasos en el pago de la compensación jubilar. La deuda total pendiente alcanza aproximadamente USD 635.241.205,60 para 13.387 beneficiarios (corte 05 de octubre de 2026).",
+    "El proyecto “Gestión del Subsistema de Empleo en el Servicio Público”, cuenta con dictamen de prioridad hasta el año 2026; por lo que, de no contar con un nuevo proyecto de inversión no se garantizaría la continuidad del pago de las compensaciones jubilares"
+   ],
+   "acciones": [
+    "El Ministerio de Trabajo y Desarrollo Humano mantiene gestiones permanentes ante el Ministerio de Desarrollo Económico y Productivo para lograr la asignación de un presupuesto superior al de ejercicios fiscales anteriores, con el propósito de ampliar la cobertura de beneficiarios, reducir la deuda acumulada, garantizar la sostenibilidad y continuidad de los pagos correspondientes a la compensación jubilar.",
+    "Con el propósito de dar continuidad al pago de las compensaciones jubilares, se realizan gestiones internas para reorientar los saldos no ejecutados de los proyectos de inversión hacia el Proyecto “Gestión del Subsistema de Empleo en el Servicio Público”, por un monto de USD 4.198.569,50, a fin de disponer de los recursos necesarios para atender estas obligaciones."
    ]
   },
   {
@@ -631,62 +631,6 @@ window.DATOS_INVERSION = {
    "acciones": [
     "Gestionar el pago de obligaciones de años anteriores de los Contratos MIES-SDII-2023-001 (construcción CDI Nuevo Ecuador en Durán) y MIES-SDII-2023-003 (construcción CDI César Plaza Monzón en Esmeraldas).",
     "Finalizada la construcción del CDI del sector los girasoles del cantón La Libertad, se deberá constatar la implementación y montaje del mobiliario."
-   ]
-  },
-  {
-   "nombre": "FORTALECIMIENTO AMPLIACIÓN E INNOVACIÓN DE LOS SERVICIOS DE DESARROLLO INFANTIL ESTRATEGIA NACIONAL MISIÓN TERNURA",
-   "cup": "102800000.0000.383775",
-   "objetivo": "Brindar servicios de atención integral de calidad a niños y niñas menores de tres años y mujeres gestantes en situación de pobreza y/o vulnerabilidad, que permitan cultivar y guiar cuidadosamente su potencial intelectual, emocional y social, guiados con una perspectiva de interculturalidad, equidad, derechos y ciudadanía.",
-   "monto_total": 181835461.19,
-   "fecha_inicio": "2019-01-01",
-   "fecha_fin": "2026-12-31",
-   "ejecutado_historico": 140227523.41,
-   "pct_ejecucion_historica": 77.12,
-   "avance_fisico": 81.15,
-   "codificado": 249447.14,
-   "certificado": 9500.87,
-   "compromiso": 36667.95,
-   "devengado": 36667.95,
-   "disponible": 150300.04,
-   "pct_ejecucion": 14.7,
-   "grupos_gasto": [
-    {
-     "grupo": "71",
-     "descripcion": "Gastos en personal para inversión",
-     "codificado": 108340.16,
-     "devengado": 3869.05
-    },
-    {
-     "grupo": "73",
-     "descripcion": "Bienes y servicios para inversión",
-     "codificado": 2195.0,
-     "devengado": 0.0
-    },
-    {
-     "grupo": "75",
-     "descripcion": "Obras públicas",
-     "codificado": 51378.28,
-     "devengado": 0.0
-    },
-    {
-     "grupo": "99",
-     "descripcion": "Otros pasivos",
-     "codificado": 87533.7,
-     "devengado": 32798.9
-    }
-   ],
-   "logros": [
-    "A través del personal técnico en territorio se ha realizado la atención en el servicio Creciendo con Nuestros Hijos - CNH en beneficio de 59.603 NN y 7.353 gestantes a nivel nacional.",
-    "Se ejecutó los contratos de obra y focalización para la adecuación de 25 Centros de Desarrollo Infantil- CDI, los cuales se encuentran prestando servicios.",
-    "Emisión de lineamientos para la finalización de la ejecución del presupuesto del proyecto."
-   ],
-   "nudos": [
-    "Debido al proceso de fusión no se ha podido ejecutar las liquidaciones del personal cesante del proyecto, se están realizando las reformas presupuestarias correspondientes para cubrir los saldos de estas obligaciones pendientes."
-   ],
-   "acciones": [
-    "Transferencia de información técnico y financiero del proyecto previo a su finalización, cierre o baja.",
-    "Proceso de cierre o baja del proyecto, una vez que se cuente con el acta definitiva de los 25 CDI.",
-    "Gestionar el cierre de contrato de crédito."
    ]
   },
   {
@@ -742,6 +686,56 @@ window.DATOS_INVERSION = {
     "Continuar con el proceso de contratación de la verificación técnica, a fin de garantizar la validación oportuna de los indicadores vinculados a desembolsos del Proyecto\nMonto total: USD 95.500; Monto 2026: USD 57.900; Monto 2027: USD 38.600",
     "Gestionar el reconocimiento de gastos del Bono 1.000 Días por USD 21.133.466,81, dentro de la categoría de gasto 11 del Acuerdo de Préstamo BIRF 9776-EC",
     "Devolución al prestamista de los saldos no ejecutados y de gastos no elegibles de los Acuerdos de Préstamo BIRF 8946-EC y 9388-EC"
+   ]
+  },
+  {
+   "nombre": "FORTALECIMIENTO AMPLIACIÓN E INNOVACIÓN DE LOS SERVICIOS DE DESARROLLO INFANTIL ESTRATEGIA NACIONAL MISIÓN TERNURA",
+   "cup": "102800000.0000.383775",
+   "objetivo": "Brindar servicios de atención integral de calidad a niños y niñas menores de tres años y mujeres gestantes en situación de pobreza y/o vulnerabilidad, que permitan cultivar y guiar cuidadosamente su potencial intelectual, emocional y social, guiados con una perspectiva de interculturalidad, equidad, derechos y ciudadanía.",
+   "monto_total": 181835461.19,
+   "fecha_inicio": "2019-01-01",
+   "fecha_fin": "2026-12-31",
+   "ejecutado_historico": 140227523.41,
+   "pct_ejecucion_historica": 77.12,
+   "avance_fisico": 81.15,
+   "codificado": 196468.86,
+   "certificado": 9500.87,
+   "compromiso": 40658.42,
+   "devengado": 40658.42,
+   "disponible": 146309.57,
+   "pct_ejecucion": 20.69,
+   "grupos_gasto": [
+    {
+     "grupo": "71",
+     "descripcion": "Gastos en personal para inversión",
+     "codificado": 108340.16,
+     "devengado": 5372.03
+    },
+    {
+     "grupo": "73",
+     "descripcion": "Bienes y servicios para inversión",
+     "codificado": 595.0,
+     "devengado": 0.0
+    },
+    {
+     "grupo": "99",
+     "descripcion": "Otros pasivos",
+     "codificado": 87533.7,
+     "devengado": 35286.39
+    }
+   ],
+   "logros": [
+    "A través del personal técnico en territorio se ha realizado la atención en el servicio Creciendo con Nuestros Hijos - CNH en beneficio de 59.603 NN y 7.353 gestantes a nivel nacional.",
+    "Se ejecutó los contratos de obra y focalización para la adecuación de 25 Centros de Desarrollo Infantil- CDI, los cuales se encuentran prestando servicios.",
+    "Emisión de lineamientos para la finalización de la ejecución del presupuesto del proyecto."
+   ],
+   "nudos": [
+    "Debido al proceso de fusión no se ha podido ejecutar las liquidaciones del personal cesante del proyecto, se están realizando las reformas presupuestarias correspondientes para cubrir los saldos de estas obligaciones pendientes."
+   ],
+   "acciones": [
+    "Transferencia de información técnico y financiero del proyecto previo a su finalización, cierre o baja.",
+    "Proceso de cierre o baja del proyecto, una vez que se cuente con el acta definitiva de los 25 CDI.",
+    "Gestionar el cierre de contrato de crédito."
    ]
   },
   {
