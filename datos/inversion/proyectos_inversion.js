@@ -1,9 +1,9 @@
 window.DATOS_INVERSION = {
- "fecha_corte": "2026-12-02",
- "fecha_corte_texto": "02 de diciembre de 2026",
+ "fecha_corte": "2026-12-03",
+ "fecha_corte_texto": "03 de diciembre de 2026",
  "corte_avance_fisico": "III trimestre 2026",
  "ejercicio_fiscal": 2026,
- "generado": "2026-12-02 10:57",
+ "generado": "2026-12-03 10:49",
  "proyectos": [
   {
    "nombre": "MECANISMO PARA EL FORTALECIMIENTO DE CAPACIDADES Y POTENCIALIDADES PARA LA JUVENTUD JÓVENES EN ACCIÓN",
@@ -19,7 +19,7 @@ window.DATOS_INVERSION = {
    "certificado": 6704.0,
    "compromiso": 613559624.94,
    "devengado": 613527780.94,
-   "disponible": 63418301.14,
+   "disponible": 59861101.14,
    "pct_ejecucion": 90.63,
    "grupos_gasto": [
     {
@@ -80,11 +80,11 @@ window.DATOS_INVERSION = {
    "pct_ejecucion_historica": 0.0,
    "avance_fisico": 41.12,
    "codificado": 8480060.99,
-   "certificado": 412333.14,
-   "compromiso": 6864478.61,
-   "devengado": 5956363.89,
-   "disponible": 1176017.8,
-   "pct_ejecucion": 70.24,
+   "certificado": 285841.77,
+   "compromiso": 6921306.62,
+   "devengado": 5970597.96,
+   "disponible": 1245681.16,
+   "pct_ejecucion": 70.41,
    "grupos_gasto": [
     {
      "grupo": "71",
@@ -102,12 +102,12 @@ window.DATOS_INVERSION = {
      "grupo": "78",
      "descripcion": "Transferencias y donaciones para inversión",
      "codificado": 4071142.89,
-     "devengado": 2520582.07
+     "devengado": 2534816.14
     }
    ],
    "logros": [
     "Según fuente infoDH con corte a septiembre de 2026 el proyecto E.D.A.S. brinda atención integral a 54.398 Personas Adultas Mayores (PAM), priorizando a quienes se encuentran en situación de pobreza, extrema pobreza y vulnerabilidad, mediante unidades de atención directa y convenios de cooperación técnica y económica, promoviendo la equidad territorial, la reducción de brechas de cobertura y atención, y el ejercicio efectivo de los derechos de esta población prioritaria.",
-    "Al 31 de julio de 2026, el proyecto registró una ejecución presupuestaria del 47%. No obstante, como resultado del proceso de fusión Ministerial y la actualización de la codificación presupuestaria, al 30 de noviembre de 2026 la ejecución se sitúa en el 70,24%."
+    "Al 31 de julio de 2026, el proyecto registró una ejecución presupuestaria del 47%. No obstante, como resultado del proceso de fusión Ministerial y la actualización de la codificación presupuestaria, al 30 de noviembre de 2026 la ejecución se sitúa en el 70,41%."
    ],
    "nudos": [
     "Limitación en la asignación presupuestaria: La asignación de recursos no cubrió la totalidad de los componentes previstos en el proyecto, condicionando su ejecución integral.",
@@ -182,10 +182,10 @@ window.DATOS_INVERSION = {
    "avance_fisico": 7.34,
    "codificado": 6763969.72,
    "certificado": 519061.9,
-   "compromiso": 3774693.86,
-   "devengado": 1985577.79,
-   "disponible": 2470213.96,
-   "pct_ejecucion": 29.36,
+   "compromiso": 3742218.58,
+   "devengado": 2015471.43,
+   "disponible": 2437841.83,
+   "pct_ejecucion": 29.8,
    "grupos_gasto": [
     {
      "grupo": "71",
@@ -197,13 +197,13 @@ window.DATOS_INVERSION = {
      "grupo": "73",
      "descripcion": "Bienes y servicios para inversión",
      "codificado": 62910.46,
-     "devengado": 2794.9
+     "devengado": 2948.9
     },
     {
      "grupo": "78",
      "descripcion": "Transferencias y donaciones para inversión",
      "codificado": 5978249.97,
-     "devengado": 1447891.22
+     "devengado": 1477630.86
     }
    ],
    "logros": [
@@ -229,11 +229,11 @@ window.DATOS_INVERSION = {
    "pct_ejecucion_historica": 0.0,
    "avance_fisico": 23.05,
    "codificado": 4600665.1,
-   "certificado": 242693.62,
-   "compromiso": 3739839.97,
-   "devengado": 2371621.1,
-   "disponible": 618131.51,
-   "pct_ejecucion": 51.55,
+   "certificado": 239180.52,
+   "compromiso": 3741473.97,
+   "devengado": 2390286.49,
+   "disponible": 620010.61,
+   "pct_ejecucion": 51.96,
    "grupos_gasto": [
     {
      "grupo": "71",
@@ -251,7 +251,7 @@ window.DATOS_INVERSION = {
      "grupo": "78",
      "descripcion": "Transferencias y donaciones para inversión",
      "codificado": 3330599.84,
-     "devengado": 1813826.65
+     "devengado": 1832492.04
     }
    ],
    "logros": [
@@ -381,11 +381,11 @@ window.DATOS_INVERSION = {
    "pct_ejecucion_historica": 0.41,
    "avance_fisico": 21.49,
    "codificado": 1699716.49,
-   "certificado": 378252.1,
-   "compromiso": 732540.68,
-   "devengado": 724306.68,
+   "certificado": 377537.7,
+   "compromiso": 733255.08,
+   "devengado": 724610.68,
    "disponible": 588283.71,
-   "pct_ejecucion": 42.61,
+   "pct_ejecucion": 42.63,
    "grupos_gasto": [
     {
      "grupo": "71",
@@ -397,7 +397,7 @@ window.DATOS_INVERSION = {
      "grupo": "73",
      "descripcion": "Bienes y servicios para inversión",
      "codificado": 631325.31,
-     "devengado": 8212.05
+     "devengado": 8516.05
     },
     {
      "grupo": "84",
@@ -700,16 +700,16 @@ window.DATOS_INVERSION = {
    "avance_fisico": 81.15,
    "codificado": 196468.86,
    "certificado": 9500.87,
-   "compromiso": 40658.42,
-   "devengado": 40658.42,
-   "disponible": 146309.57,
-   "pct_ejecucion": 20.69,
+   "compromiso": 41479.09,
+   "devengado": 41479.09,
+   "disponible": 145488.9,
+   "pct_ejecucion": 21.11,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 108340.16,
-     "devengado": 5372.03
+     "devengado": 6192.7
     },
     {
      "grupo": "73",
