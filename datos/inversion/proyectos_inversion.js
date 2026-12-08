@@ -3,7 +3,7 @@ window.DATOS_INVERSION = {
  "fecha_corte_texto": "08 de diciembre de 2026",
  "corte_avance_fisico": "III trimestre 2026",
  "ejercicio_fiscal": 2026,
- "generado": "2026-12-08 10:03",
+ "generado": "2026-12-08 13:11",
  "proyectos": [
   {
    "nombre": "MECANISMO PARA EL FORTALECIMIENTO DE CAPACIDADES Y POTENCIALIDADES PARA LA JUVENTUD JÓVENES EN ACCIÓN",
@@ -670,22 +670,21 @@ window.DATOS_INVERSION = {
     }
    ],
    "logros": [
-    "Cierre exitoso de la etapa de justificación de gastos de los acuerdos de préstamos BIRF 8946 y 9388, además las auditorías financieras expresan opinión sin salvedades.",
-    "Ejecución de la Encuesta ENDI por parte del INEC (co-ejecutor) con un monto de 3,9 millones para el 2026.",
-    "Al 30 de septiembre de 2026 se ha alcanzado el 80,55% de la meta de 135.000, mujeres embarazadas y niños pobres menores de 3 años en parroquias priorizadas que reciben transferencias monetarias condicionales definidas (BMD/BDH/BDHV) y servicios de desarrollo infantil integral.",
-    "Suscripción del Convenio entre el INEC-MTDH (asignación de techo presupuestario año 2027 por USD 1,1 millones)."
+    "El proyecto presenta avances significativos en la gestión y seguimiento de los indicadores, destacándose el DLI 24 con un cumplimiento de 86,05%.",
+    "Se fortaleció la coordinación interinstitucional para la preparación de la misión GCFF, articulando acciones con Cancillería, PNUD y las unidades técnicas del MTDH, con énfasis en movilidad humana e inclusión económica.",
+    "Se sistematizaron los casos de violencia reportados en los servicios de Desarrollo Infantil Integral durante el primer semestre de 2026, desagregados por tipología y variables sociodemográficas, para identificar patrones y fortalecer las medidas institucionales de prevención y respuesta.",
+    "Elaboración de una nota metodológica del análisis del registro administrativo del programa Jóvenes en Acción con el objetivo de que esta fuente de información sea una base de identificación de potenciales beneficiarios que se puedan impulsar para la movilidad social.",
+    "Participación en el Evento de la Misión de Supervisión Proyecto “Red de Protección Social” (P167416) del 23 al 25 de noviembre de 2026."
    ],
    "nudos": [
-    "Proceso de reestructura del Acuerdo de Préstamo BIRF 9776-EC por reasignación y reprogramación de recursos y ampliación de plazo y proceso.",
-    "Posible devolución de recursos por parte del co-ejecutor del proyecto.",
-    "Devolución de recursos no gastados de los acuerdos de préstamo BIRF 8946 y 9388."
+    "Pendiente la contratación de los especialistas para completar el equipo de la UIP del MTDH, especialmente el Especialista de Adquisiciones, Legal, Financiero y de Planificación tomando en cuenta en la etapa que se encuentra el Proyecto."
    ],
    "acciones": [
-    "Seguimiento entre el MDEP y el Banco Mundial de la solicitud de restructura del acuerdo de préstamo BIRF 9776-EC presentada el 29 de octubre de 2026, la cual ya cuenta con la conformidad técnica del BM",
-    "Contratar al especialista de adquisiciones para la revisión de los procesos preparatorios regulados por BIRF.",
-    "Continuar con el proceso de contratación de la verificación técnica, a fin de garantizar la validación oportuna de los indicadores vinculados a desembolsos del Proyecto\nMonto total: USD 95.500; Monto 2026: USD 57.900; Monto 2027: USD 38.600",
-    "Gestionar el reconocimiento de gastos del Bono 1.000 Días por USD 21.133.466,81, dentro de la categoría de gasto 11 del Acuerdo de Préstamo BIRF 9776-EC",
-    "Devolución al prestamista de los saldos no ejecutados y de gastos no elegibles de los Acuerdos de Préstamo BIRF 8946-EC y 9388-EC"
+    "Concluir el proceso de reestructuración del acuerdo de préstamo BIRF 9776-EC que incorpora la reasignación de recursos entre componentes, fusión del MTDH y una posible ampliación de plazo.",
+    "Seguimiento de los indicadores vinculados a resultados del DLI 24 135.000 mujeres embarazadas y niños pobre menores de 3 años en parroquias priorizadas que reciben transferencias monetarias condicionales definidas y servicios de desarrollo infantil integral.",
+    "Dar continuidad a las acciones de inclusión económica y fortalecimiento del Crédito de Desarrollo Humano (CDH).",
+    "Mantener la implementación de los compromisos sociales y ambientales del proyecto, fortaleciendo la participación ciudadana, mecanismos de atención de reclamos y cumplimiento de los estándares establecidos por el Banco Mundial.",
+    "Se ha puesto énfasis en el proceso de coordinación con las entidades ejecutoras y coejecutora de los Acuerdos de Crédito BIRF 8946 – BIRF 9388 con relación al proceso Caso Devolución de recursos no gastados y Caso excepcional."
    ]
   },
   {
