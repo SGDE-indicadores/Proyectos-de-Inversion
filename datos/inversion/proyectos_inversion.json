@@ -1,9 +1,9 @@
 {
- "fecha_corte": "2026-12-09",
- "fecha_corte_texto": "09 de diciembre de 2026",
+ "fecha_corte": "2026-12-10",
+ "fecha_corte_texto": "10 de diciembre de 2026",
  "corte_avance_fisico": "III trimestre 2026",
  "ejercicio_fiscal": 2026,
- "generado": "2026-12-09 10:39",
+ "generado": "2026-12-10 10:48",
  "proyectos": [
   {
    "nombre": "MECANISMO PARA EL FORTALECIMIENTO DE CAPACIDADES Y POTENCIALIDADES PARA LA JUVENTUD JÓVENES EN ACCIÓN",
@@ -14,13 +14,13 @@
    "fecha_fin": "2027-12-31",
    "ejecutado_historico": 86591782.05,
    "pct_ejecucion_historica": 10.33,
-   "avance_fisico": 32.27,
-   "codificado": 676979650.09,
+   "avance_fisico": 8.63,
+   "codificado": 668972850.09,
    "certificado": 4581.04,
-   "compromiso": 623254516.56,
-   "devengado": 623238985.6,
-   "disponible": 45692717.31,
-   "pct_ejecucion": 92.06,
+   "compromiso": 628500116.56,
+   "devengado": 628486261.6,
+   "disponible": 39779289.1,
+   "pct_ejecucion": 93.95,
    "grupos_gasto": [
     {
      "grupo": "71",
@@ -32,13 +32,13 @@
      "grupo": "73",
      "descripcion": "Bienes y servicios para inversión",
      "codificado": 113667.48,
-     "devengado": 65028.8
+     "devengado": 66704.8
     },
     {
      "grupo": "78",
      "descripcion": "Transferencias y donaciones para inversión",
-     "codificado": 676717600.0,
-     "devengado": 623113200.0
+     "codificado": 668710800.0,
+     "devengado": 628358800.0
     },
     {
      "grupo": "84",
@@ -72,7 +72,7 @@
   {
    "nombre": "E.D.A.S - ENVEJECIMIENTO DIGNO ACTIVO Y SALUDABLE VIVIR CON SENTIDO ENVEJECER CON DIGNIDAD",
    "cup": "102800000.0000.391036",
-   "objetivo": "Fortalecer la capacidad institucional, técnica y profesional del Estado ecuatoriano para responder de manera integral y sostenible al acelerado proceso de envejecimiento poblacional, garantizando la cobertura, calidad y equidad territorial de los servicios gerontológicos, con el fin de reducir la vulnerabilidad y asegurar el ejercicio pleno de los derechos de las personas adultas mayores.",
+   "objetivo": "Contribuir a la mejora de la calidad de vida y al ejercicio efectivo de derechos de las personas adultas mayores, mediante la ampliación de la cobertura de los servicios gerontológicos públicos no médicos, en articulación con la protección social contributiva y no contributiva, como parte del acceso universal a los servicios de protección social. garantizando la cobertura, calidad y equidad territorial de los servicios gerontológicos, con el fin de reducir la vulnerabilidad y asegurar el ejercicio pleno de los derechos de las personas adultas mayores.",
    "monto_total": 114656622.21,
    "fecha_inicio": "2026-01-01",
    "fecha_fin": "2029-12-31",
@@ -80,17 +80,17 @@
    "pct_ejecucion_historica": 0.0,
    "avance_fisico": 41.12,
    "codificado": 8480060.99,
-   "certificado": 94124.24,
-   "compromiso": 7113542.94,
-   "devengado": 6383268.98,
-   "disponible": 1251415.33,
-   "pct_ejecucion": 75.27,
+   "certificado": 88314.35,
+   "compromiso": 7093515.44,
+   "devengado": 6483685.29,
+   "disponible": 1146037.64,
+   "pct_ejecucion": 76.46,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 4392030.5,
-     "devengado": 3467355.05
+     "devengado": 3469021.16
     },
     {
      "grupo": "73",
@@ -102,12 +102,12 @@
      "grupo": "78",
      "descripcion": "Transferencias y donaciones para inversión",
      "codificado": 4071142.89,
-     "devengado": 2908861.64
+     "devengado": 3007611.84
     }
    ],
    "logros": [
     "Según fuente infoDH con corte a septiembre de 2026 el proyecto E.D.A.S. brinda atención integral a 54.398 Personas Adultas Mayores (PAM), priorizando a quienes se encuentran en situación de pobreza, extrema pobreza y vulnerabilidad, mediante unidades de atención directa y convenios de cooperación técnica y económica, promoviendo la equidad territorial, la reducción de brechas de cobertura y atención, y el ejercicio efectivo de los derechos de esta población prioritaria.",
-    "Al 31 de julio de 2026, el proyecto registró una ejecución presupuestaria del 47%. No obstante, como resultado del proceso de fusión Ministerial y la actualización de la codificación presupuestaria, al 09 de diciembre de 2026 la ejecución se sitúa en el 75,27%."
+    "Al 31 de julio de 2026, el proyecto registró una ejecución presupuestaria del 47%. No obstante, como resultado del proceso de fusión Ministerial y la actualización de la codificación presupuestaria, al 30 de noviembre de 2026 la ejecución se sitúa en el 76,46%."
    ],
    "nudos": [
     "Limitación en la asignación presupuestaria: La asignación de recursos no cubrió la totalidad de los componentes previstos en el proyecto, condicionando su ejecución integral.",
@@ -130,23 +130,23 @@
    "ejecutado_historico": 0.0,
    "pct_ejecucion_historica": 0.0,
    "avance_fisico": 74.39,
-   "codificado": 8192676.15,
+   "codificado": 8004373.74,
    "certificado": 5000.0,
-   "compromiso": 5910092.86,
-   "devengado": 5910092.86,
-   "disponible": 2277583.29,
-   "pct_ejecucion": 72.14,
+   "compromiso": 5921824.47,
+   "devengado": 5921824.47,
+   "disponible": 2077549.27,
+   "pct_ejecucion": 73.98,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
-     "codificado": 8131925.15,
-     "devengado": 5910092.86
+     "codificado": 7999372.74,
+     "devengado": 5921824.47
     },
     {
      "grupo": "73",
      "descripcion": "Bienes y servicios para inversión",
-     "codificado": 60750.0,
+     "codificado": 5000.0,
      "devengado": 0.0
     },
     {
@@ -173,7 +173,7 @@
   {
    "nombre": "SOSTENIBILIDAD DE LOS SERVICIOS DE PROTECCIÓN ESPECIAL POTENCIANDO LOS PROCESOS DE MODALIDADES ALTERNATIVAS PARA…",
    "cup": "102800000.0000.391038",
-   "objetivo": "Atender, al 2029, a 46.230 niñas, niños, adolescentes, vulnerados en sus derechos, a través del acceso a servicios de protección especial de acuerdo a la norma técnica correspondiente a cada modalidad de atención.",
+   "objetivo": "Sostenibilidad de los servicios de protección especial, potenciando los procesos de modalidades alternativas para los sistemas de protección en el ciclo de vida a nivel nacional cada modalidad de atención.",
    "monto_total": 79483369.71,
    "fecha_inicio": "2026-01-01",
    "fecha_fin": "2029-12-31",
@@ -181,17 +181,17 @@
    "pct_ejecucion_historica": 0.0,
    "avance_fisico": 7.34,
    "codificado": 6763969.72,
-   "certificado": 280691.54,
-   "compromiso": 4009417.03,
-   "devengado": 2451158.2,
-   "disponible": 1876923.26,
-   "pct_ejecucion": 36.24,
+   "certificado": 259338.78,
+   "compromiso": 4006231.51,
+   "devengado": 2657515.6,
+   "disponible": 1313665.79,
+   "pct_ejecucion": 39.29,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 722809.37,
-     "devengado": 537079.34
+     "devengado": 538323.54
     },
     {
      "grupo": "73",
@@ -203,7 +203,7 @@
      "grupo": "78",
      "descripcion": "Transferencias y donaciones para inversión",
      "codificado": 5978249.97,
-     "devengado": 1908244.43
+     "devengado": 2113357.63
     }
    ],
    "logros": [
@@ -221,37 +221,37 @@
   {
    "nombre": "FORTALECIMIENTO DE LOS SERVICIOS CORRESPONSABILIDAD Y GESTIÓN OPERATIVA PARA LA ATENCIÓN A PERSONAS CON DISCAPACIDAD",
    "cup": "102800000.0000.391027",
-   "objetivo": "Implementar y diversificar los servicios de atención y protección a personas con discapacidad y personas cuidadoras de personas con discapacidad atendidas por el Ministerio de Trabajo y Desarrollo Humano (MTDH) basado en el modelo social de atención para promover una vida autónoma e independiente con la participación activa de la familia y redes de apoyo",
+   "objetivo": "Implementar y diversificar los servicios de atención y protección a personas con discapacidad y personas cuidadoras de personas con discapacidad atendidas por el Ministerio de Trabajo y Desarrollo Humano (MTDH) basado en el modelo social de atención para promover una vida autónoma e independiente con la participación activa de la familia y redes de apoyo.",
    "monto_total": 76690658.45,
    "fecha_inicio": "2026-01-01",
    "fecha_fin": "2029-12-31",
    "ejecutado_historico": 0.0,
    "pct_ejecucion_historica": 0.0,
    "avance_fisico": 23.05,
-   "codificado": 4600665.1,
-   "certificado": 132176.34,
-   "compromiso": 3847925.42,
-   "devengado": 2562151.69,
-   "disponible": 458620.58,
-   "pct_ejecucion": 55.69,
+   "codificado": 4596846.91,
+   "certificado": 157625.0,
+   "compromiso": 3824146.33,
+   "devengado": 2693538.16,
+   "disponible": 426907.44,
+   "pct_ejecucion": 58.6,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 670933.65,
-     "devengado": 305595.26
+     "devengado": 307264.83
     },
     {
      "grupo": "73",
      "descripcion": "Bienes y servicios para inversión",
-     "codificado": 599131.61,
-     "devengado": 295520.52
+     "codificado": 595313.42,
+     "devengado": 296337.52
     },
     {
      "grupo": "78",
      "descripcion": "Transferencias y donaciones para inversión",
      "codificado": 3330599.84,
-     "devengado": 1961035.91
+     "devengado": 2089935.81
     }
    ],
    "logros": [
@@ -273,13 +273,13 @@
   {
    "nombre": "COMPROMISO POR EL EMPLEO",
    "cup": "113150000.0000.387998",
-   "objetivo": "Fortalecer el perfil profesional e impulsar la inclusión laboral de jóvenes de 18 a 26 años, mujeres y adultos de 45 a 64 años al mercado laboral formal mediante la identificación de la oferta y demanda laboral, gestión de capacitación, certificación por competencias laborales y la generación de mecanismos y herramientas para su inserción laboral.",
+   "objetivo": "Facilitar el ingreso y la reinserción al mercado laboral de jóvenes de 18 a 26 años, mujeres y adultos de 45 a 64 años.",
    "monto_total": 28688334.0,
    "fecha_inicio": "2023-01-01",
    "fecha_fin": "2027-12-31",
    "ejecutado_historico": 190713.34,
    "pct_ejecucion_historica": 0.66,
-   "avance_fisico": 6.74,
+   "avance_fisico": 2.7,
    "codificado": 4088622.47,
    "certificado": 1278126.96,
    "compromiso": 800192.36,
@@ -333,19 +333,19 @@
    "fecha_fin": "2026-12-31",
    "ejecutado_historico": 10876320.34,
    "pct_ejecucion_historica": 64.08,
-   "avance_fisico": 66.31,
+   "avance_fisico": 13.27,
    "codificado": 2741976.68,
    "certificado": 698863.75,
    "compromiso": 1838317.44,
-   "devengado": 1204617.24,
+   "devengado": 1372893.22,
    "disponible": 204795.49,
-   "pct_ejecucion": 43.93,
+   "pct_ejecucion": 50.07,
    "grupos_gasto": [
     {
      "grupo": "73",
      "descripcion": "Bienes y servicios para inversión",
      "codificado": 2741876.68,
-     "devengado": 1204617.24
+     "devengado": 1372893.22
     },
     {
      "grupo": "77",
@@ -379,25 +379,25 @@
    "fecha_fin": "2029-12-31",
    "ejecutado_historico": 163128.1,
    "pct_ejecucion_historica": 0.41,
-   "avance_fisico": 21.49,
+   "avance_fisico": 20.7,
    "codificado": 1699716.49,
-   "certificado": 369191.03,
-   "compromiso": 746868.82,
-   "devengado": 733892.75,
-   "disponible": 574382.88,
-   "pct_ejecucion": 43.18,
+   "certificado": 368231.03,
+   "compromiso": 747837.45,
+   "devengado": 735157.38,
+   "disponible": 245923.35,
+   "pct_ejecucion": 43.25,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 992318.28,
-     "devengado": 722672.7
+     "devengado": 723641.33
     },
     {
      "grupo": "73",
      "descripcion": "Bienes y servicios para inversión",
      "codificado": 631325.31,
-     "devengado": 11220.05
+     "devengado": 11516.05
     },
     {
      "grupo": "84",
@@ -436,19 +436,19 @@
   {
    "nombre": "DESARROLLO INTEGRAL DE PUEBLOS Y NACIONALIDADES AFROECUATORIANOS Y MONTUBIOS DEL ECUADOR",
    "cup": "106860000.0000.387192",
-   "objetivo": "Apoyar al fortalecimiento socio-económico-cultural de los pueblos y nacionalidades, mediante el aprovechamiento sostenible y sustentable de los recursos naturales y patrimonios, que les permita mejorar sus ingresos familiares y el goce pleno de sus derechos culturales; en pos de la construcción de un estado plurinacional e intercultural.",
+   "objetivo": "Apoyar al fortalecimiento socioeconómico-cultural de los pueblos y nacionalidades, mediante el aprovechamiento sostenible y sustentable de los recursos naturales y patrimonios, que les permita mejorar sus ingresos familiares y el goce pleno de sus derechos culturales; en pos de la construcción de un estado plurinacional e intercultural. patrimonios, que les permita mejorar sus ingresos familiares y el goce pleno de sus derechos culturales; en pos de la construcción de un estado plurinacional e intercultural.",
    "monto_total": 77665000.0,
    "fecha_inicio": "2022-01-01",
    "fecha_fin": "2029-12-31",
    "ejecutado_historico": 15635363.87,
    "pct_ejecucion_historica": 20.13,
-   "avance_fisico": 23.5,
-   "codificado": 1688740.07,
+   "avance_fisico": 7.93,
+   "codificado": 1345341.1,
    "certificado": 12441.0,
    "compromiso": 1299544.43,
    "devengado": 1285664.23,
    "disponible": 33355.67,
-   "pct_ejecucion": 76.13,
+   "pct_ejecucion": 95.56,
    "grupos_gasto": [
     {
      "grupo": "71",
@@ -459,19 +459,13 @@
     {
      "grupo": "73",
      "descripcion": "Bienes y servicios para inversión",
-     "codificado": 188585.85,
+     "codificado": 115978.14,
      "devengado": 89656.94
-    },
-    {
-     "grupo": "77",
-     "descripcion": "Otros gastos de inversión",
-     "codificado": 1500.0,
-     "devengado": 0.0
     },
     {
      "grupo": "78",
      "descripcion": "Transferencias y donaciones para inversión",
-     "codificado": 1405605.88,
+     "codificado": 1136314.62,
      "devengado": 1136314.62
     }
    ],
@@ -509,19 +503,19 @@
   {
    "nombre": "FORTALECIMIENTO DE LOS SERVICIOS DE PREVENCIÓN Y PROTECCIÓN ESPECIAL EN EL CICLO DE VIDA A NIVEL NACIONAL",
    "cup": "102800000.0000.387151",
-   "objetivo": "Fortalecer los servicios de protección especial de acuerdo a modelo de atención y normativa técnica en el ciclo de vida con énfasis en las niñas, niños y adolescentes en situación de pobreza, extrema pobreza y vulnerabilidad en el Ecuador.",
+   "objetivo": "Fortalecimiento de los servicios de prevención y protección especial en el ciclo de vida a nivel nacional",
    "monto_total": 53292277.75,
    "fecha_inicio": "2022-01-01",
    "fecha_fin": "2025-12-31",
    "ejecutado_historico": 50391276.58,
    "pct_ejecucion_historica": 94.56,
-   "avance_fisico": 80.45,
+   "avance_fisico": 0.0,
    "codificado": 663247.66,
    "certificado": 9762.9,
-   "compromiso": 83967.82,
-   "devengado": 16956.18,
-   "disponible": 569516.94,
-   "pct_ejecucion": 2.56,
+   "compromiso": 92326.8,
+   "devengado": 25315.16,
+   "disponible": 561157.96,
+   "pct_ejecucion": 3.82,
    "grupos_gasto": [
     {
      "grupo": "78",
@@ -533,7 +527,7 @@
      "grupo": "99",
      "descripcion": "Otros pasivos",
      "codificado": 398868.61,
-     "devengado": 16956.18
+     "devengado": 25315.16
     }
    ],
    "logros": [],
@@ -549,13 +543,13 @@
   {
    "nombre": "PROYECTO DE GESTIÓN DEL SUBSISTEMA DE EMPLEO EN EL SERVICIO PÚBLICO",
    "cup": "113150000.0000.388033",
-   "objetivo": "Implementar planes de desvinculación en las instituciones de la Función Ejecutiva, otras funciones del Estado y entidades creadas por la Constitución o la ley",
+   "objetivo": "Mejorar la calidad de los servicios prestados por las instituciones de la Función Ejecutiva, otras funciones del Estado y entidades creadas por la Constitución o la ley.",
    "monto_total": 1918278698.33,
    "fecha_inicio": "2023-01-01",
    "fecha_fin": "2026-12-31",
    "ejecutado_historico": 704002141.93,
    "pct_ejecucion_historica": 36.7,
-   "avance_fisico": 50.47,
+   "avance_fisico": 12.17,
    "codificado": 530163.29,
    "certificado": 0.0,
    "compromiso": 500256.81,
@@ -591,19 +585,19 @@
   {
    "nombre": "IMPLEMENTACIÓN DE ENTORNOS SEGUROS Y PROTECTORES EN LA ATENCIÓN DEL SERVICIO DE DESARROLLO INFANTIL INTEGRAL A…",
    "cup": "102800000.0000.387203",
-   "objetivo": "Mejorar la calidad de la atención directa en Desarrollo Infantil de niñas y niños de 12 a 36 meses de edad en sectores vulnerables mediante la implementación de espacios seguros y protectores con mobiliario especializado en las provincias de Esmeraldas, Manabí, Guayas, Santa Elena, Pichincha, El Oro y Sucumbíos",
+   "objetivo": "Mejorar la calidad de la atención directa en Desarrollo Infantil, de niñas y niños de 12 a 36 meses de edad en sectores vulnerables mediante la implementación de espacios seguros y protectores con mobiliario especializados.",
    "monto_total": 8421041.8,
    "fecha_inicio": "2022-01-01",
    "fecha_fin": "2025-12-31",
    "ejecutado_historico": 1327439.65,
    "pct_ejecucion_historica": 15.76,
-   "avance_fisico": 34.59,
+   "avance_fisico": 0.0,
    "codificado": 408589.64,
    "certificado": 0.0,
-   "compromiso": 138577.2,
-   "devengado": 12006.67,
-   "disponible": 270012.44,
-   "pct_ejecucion": 2.94,
+   "compromiso": 126570.53,
+   "devengado": 0.0,
+   "disponible": 282019.11,
+   "pct_ejecucion": 0.0,
    "grupos_gasto": [
     {
      "grupo": "75",
@@ -621,7 +615,7 @@
      "grupo": "99",
      "descripcion": "Otros pasivos",
      "codificado": 12112.27,
-     "devengado": 12006.67
+     "devengado": 0.0
     }
    ],
    "logros": [
@@ -642,19 +636,19 @@
   {
    "nombre": "DISEÑO E IMPLEMENTACIÓN DE SERVICIOS DE INCLUSIÓN ECONÓMICA Y SOCIAL DIRIGIDOS A USUARIOS DEL MIES",
    "cup": "102800000.0000.384446",
-   "objetivo": "Implementar servicios de inclusión económica y social para mejorar el nivel socioeconómico de la población en condiciones de pobreza y vulnerabilidad.",
+   "objetivo": "Implementar servicios de inclusión económica y social para mejorar el nivel socio-económico de los usuarios de los servicios MIES",
    "monto_total": 25755013.46,
    "fecha_inicio": "2019-05-10",
    "fecha_fin": "2027-12-31",
    "ejecutado_historico": 13937629.15,
    "pct_ejecucion_historica": 54.12,
-   "avance_fisico": 34.44,
+   "avance_fisico": 3.58,
    "codificado": 242675.05,
    "certificado": 3115.0,
    "compromiso": 150754.14,
-   "devengado": 125090.39,
+   "devengado": 127760.39,
    "disponible": 88805.91,
-   "pct_ejecucion": 51.55,
+   "pct_ejecucion": 52.65,
    "grupos_gasto": [
     {
      "grupo": "71",
@@ -666,7 +660,7 @@
      "grupo": "73",
      "descripcion": "Bienes y servicios para inversión",
      "codificado": 178146.32,
-     "devengado": 81464.0
+     "devengado": 84134.0
     },
     {
      "grupo": "99",
@@ -696,19 +690,19 @@
   {
    "nombre": "FORTALECIMIENTO AMPLIACIÓN E INNOVACIÓN DE LOS SERVICIOS DE DESARROLLO INFANTIL ESTRATEGIA NACIONAL MISIÓN TERNURA",
    "cup": "102800000.0000.383775",
-   "objetivo": "Brindar servicios de atención integral de calidad a niños y niñas menores de tres años y mujeres gestantes en situación de pobreza y/o vulnerabilidad, que permitan cultivar y guiar cuidadosamente su potencial intelectual, emocional y social, guiados con una perspectiva de interculturalidad, equidad, derechos y ciudadanía.",
+   "objetivo": "Mejorar las condiciones en los servicios del MTDH, para niñas y niños de 0 a 3 años de edad y mujeres gestantes, mediante estrategias de articulación intersectorial y el involucramiento de la familia para el Desarrollo Infantil Integral.",
    "monto_total": 181835461.19,
    "fecha_inicio": "2019-01-01",
    "fecha_fin": "2026-12-31",
    "ejecutado_historico": 140227523.41,
    "pct_ejecucion_historica": 77.12,
-   "avance_fisico": 81.15,
+   "avance_fisico": 11.86,
    "codificado": 196468.86,
    "certificado": 9220.38,
-   "compromiso": 45949.38,
-   "devengado": 45949.38,
-   "disponible": 141299.1,
-   "pct_ejecucion": 23.39,
+   "compromiso": 46683.71,
+   "devengado": 46683.71,
+   "disponible": 140564.77,
+   "pct_ejecucion": 23.76,
    "grupos_gasto": [
     {
      "grupo": "71",
@@ -726,7 +720,7 @@
      "grupo": "99",
      "descripcion": "Otros pasivos",
      "codificado": 87533.7,
-     "devengado": 36653.79
+     "devengado": 37388.12
     }
    ],
    "logros": [
@@ -746,13 +740,13 @@
   {
    "nombre": "SOSTENIBILIDAD DE LOS SERVICIOS GERONTOLÓGICOS Y AMPLIACIÓN DE LA COBERTURA CON UN ENFOQUE EN EL ENVEJECIMIENTO",
    "cup": "102800000.0000.387169",
-   "objetivo": "Fortalecer el Sistema de Inclusión y Equidad Social para la protección y atención integral en el ejercicio de los derechos para la población adulta mayor, con énfasis en las que se encuentran en condiciones de pobreza, extrema pobreza y vulnerabilidad",
+   "objetivo": "Fortalecer el Sistema de Inclusión y Equidad Social para la protección y atención integral en el ejercicio de los derechos para la población adulta mayor (PAM), con énfasis en aquellas PAM que se encuentran en condiciones de: pobreza, extrema pobreza y vulnerabilidad.",
    "monto_total": 75917509.58,
    "fecha_inicio": "2022-01-01",
    "fecha_fin": "2025-12-31",
    "ejecutado_historico": 74621364.18,
    "pct_ejecucion_historica": 98.29,
-   "avance_fisico": 99.78,
+   "avance_fisico": 0.0,
    "codificado": 191959.31,
    "certificado": 375.4,
    "compromiso": 141626.12,
@@ -798,7 +792,7 @@
    "certificado": 14.49,
    "compromiso": 79630.94,
    "devengado": 79630.94,
-   "disponible": 38280.75,
+   "disponible": 36280.75,
    "pct_ejecucion": 67.53,
    "grupos_gasto": [
     {
@@ -841,25 +835,25 @@
   {
    "nombre": "ESTRATEGIA DE FORTALECIMIENTO DEL TALENTO HUMANO E INNOVACIÓN EN LOS SERVICIOS SOCIALES - EFTHISS",
    "cup": "102800000.0000.387124",
-   "objetivo": "Garantizar una atención de calidad a las y los usuarios de los servicios de inclusión social del MIES a través del fortalecimiento de las competencias cognitivas, procedimentales, actitudinales y socio-organizativas del personal técnico y operativo que realiza la atención, el seguimiento y la asistencia técnica en las unidades de atención.",
+   "objetivo": "Fortalecer las competencias cognitivas, procedimentales, actitudinales y socio-organizativas del personal que brinda los servicios de inclusión social en el MIES, de modo que estén en la capacidad de aplicar procesos que generen un óptimo desarrollo integral de niñas y niños, personas con discapacidad, personas adultas mayores y personas en situación de protección especial, en corresponsabilidad con la familia y la comunidad.",
    "monto_total": 1189408.39,
    "fecha_inicio": "2022-01-01",
    "fecha_fin": "2025-12-31",
    "ejecutado_historico": 1180974.81,
    "pct_ejecucion_historica": 99.29,
-   "avance_fisico": 92.47,
+   "avance_fisico": 0.0,
    "codificado": 5845.74,
    "certificado": 0.0,
-   "compromiso": 4818.06,
-   "devengado": 4818.06,
-   "disponible": 1027.68,
-   "pct_ejecucion": 82.42,
+   "compromiso": 3745.08,
+   "devengado": 3745.08,
+   "disponible": 2100.66,
+   "pct_ejecucion": 64.07,
    "grupos_gasto": [
     {
      "grupo": "99",
      "descripcion": "Otros pasivos",
      "codificado": 5845.74,
-     "devengado": 4818.06
+     "devengado": 3745.08
     }
    ],
    "logros": [],
@@ -873,13 +867,13 @@
   {
    "nombre": "INFANCIA CON FUTURO",
    "cup": "30380000.0000.387165",
-   "objetivo": "Realizar la articulación de la EECSDI a través de la captación y caracterización de la población objetivo, coordinación y vinculación con los actores de territorio y la promoción de cambio social y comportamiento adecuado para incidir en la disminución de la prevalencia de la DCI.",
+   "objetivo": "Realizar la articulación de la EECSDI a través de la captación y caracterización de la población objetivo, coordinación y vinculación con los actores de territorio y la promoción de cambio social y comportamiento adecuado para incidir en la disminución de la prevalencia de la DCI",
    "monto_total": 30681062.62,
    "fecha_inicio": "2021-11-01",
    "fecha_fin": "2025-12-31",
    "ejecutado_historico": 24342483.12,
    "pct_ejecucion_historica": 79.34,
-   "avance_fisico": 91.35,
+   "avance_fisico": 0.0,
    "codificado": 348.19,
    "certificado": 0.0,
    "compromiso": 0.0,
