@@ -3,7 +3,7 @@ window.DATOS_INVERSION = {
  "fecha_corte_texto": "11 de diciembre de 2026",
  "corte_avance_fisico": "III trimestre 2026",
  "ejercicio_fiscal": 2026,
- "generado": "2026-12-11 11:02",
+ "generado": "2026-12-11 13:57",
  "proyectos": [
   {
    "nombre": "MECANISMO PARA EL FORTALECIMIENTO DE CAPACIDADES Y POTENCIALIDADES PARA LA JUVENTUD JÓVENES EN ACCIÓN",
@@ -48,25 +48,24 @@ window.DATOS_INVERSION = {
     }
    ],
    "logros": [
-    "Actualización a 150 mil jóvenes, consolidación normativa y operativa del tercer período, mediante el Decreto Ejecutivo Nro. 435 y el instrumento que regula la ejecución de las transferencias.",
-    "Avance significativo en transferencias monetarias: 142.135 jóvenes con primer desembolso y 124.044 con segundo pago, alcanzando una ejecución de USD 107.475.600.",
-    "Fortalecimiento de capacidades: 21.649 jóvenes capacitados.",
-    "Actualización del proyecto y gestión de disponibilidad presupuestaria, incluyendo el dictamen de actualización de prioridad y los trámites para ampliar la intervención hasta 700.000 jóvenes.",
-    "Avances en gestión tecnológica mediante el Sistema Web Jóvenes en Acción, herramientas de seguimiento en Power BI y gestión de los Espacios Juveniles de Participación."
+    "Actualización hasta 700 mil jóvenes, consolidación normativa y operativa del cuarto período, mediante el Decreto Ejecutivo Nro. 520 y el instrumento que regula la ejecución de las transferencias y la coordinación interinstitucional. Sumado a los 150.000 beneficiarios en el marco del Decreto Ejecutivo Nro. 435",
+    "Tercer periodo: avance significativo en transferencias monetarias: 142.135 jóvenes con primer desembolso y 113.266 con segundo pago, alcanzando una ejecución de USD 153.503.200. Cuarto período: avance significativo que han recibido al menos una transferencia 690.814 jóvenes",
+    "Cuarto período: en ejecución a través de la gestión de siete entidades ejecutoras con las cuales se ha incluido a la empresa privada.",
+    "Fortalecimiento de capacidades: 322.806 jóvenes capacitados.",
+    "Se fortalece la gestión tecnológica mediante el Sistema Web Jóvenes en Acción, Power BI y el seguimiento de los Espacios Juveniles de Participación. La plataforma consolida información de participantes, capacitaciones y pagos mediante procesos ETL, depuración y controles de calidad. Su modelo relacional aplica principios de normalización para reducir redundancias y mejorar la integridad de los datos. Se continúa avanzando en seguridad, trazabilidad de transferencias, validación bancaria y optimización de consultas, facilitando la atención de novedades y la generación de reportes institucionales."
    ],
    "nudos": [
-    "Trámites administrativos y financieros pendientes, incluidos avales, certificaciones y convalidaciones que condicionan pagos de mentores y otras obligaciones del proyecto.",
-    "Capacidad operativa territorial no cuenta con Analistas de Juventudes (Guayaquil, Zamora y Rumiñahui) lo que provoca diferencias en el avance de los procesos desconcentrados",
-    "Procesos territoriales pendientes: como contratación de mentores, mantenimiento y equipamiento de Espacios Juveniles de Participación.",
-    "Acceso y proceso de depuración a data 2024."
+    "La gestión interinsitucional conlleva varias acciones que pueden relantizar los procesos",
+    "Las entidades ejecutoras deben validar las actividades y remitir las solicitudes de pago en las fechas estimadas",
+    "La gestión con la empresa privada es importante sin embargo su capacidad de vincular a los beneficiarios es baja, además los perfiles actuales de los jóvenes no se adaptan a la demanda efectiva de la empresa",
+    "Procesos territoriales pendientes: como contratación de mentores, mantenimiento y equipamiento de Espacios Juveniles de Participación."
    ],
    "acciones": [
-    "La gestión de la transferencia del tercer período en cuanto al tercer pago.",
-    "Emisión de la normativa correspondiente para el cuarto periodo del mecanismo a abrirse en 2026",
+    "Se han finalizado las actividades por parte de los jóvenes del tercer período y se han procesado las tres transferencias, así como nos encontramos en el segundo mes de actividades del cuarto período y dicho desembolso ha sido realizado de manera anticipada. Se ha alcanzado para el tercer período una ejecución del 85% de transferencias y para el cuarto período una ejecución de 95% de transferencias.",
+    "Se ha realizado los desembolsos a los beneficiarios según lo programado.",
+    "Fortalecer los compromisos con la empresa privada y seguimiento de las acciones iniciadas.",
     "Mantener el Sistema Web Jóvenes en Acción e integración de nuevos módulos y controles de calidad de la información.",
-    "Fortalecer el seguimiento semanal de ejecución física, presupuestaria y territorial.",
-    "Garantizar la continuidad de mentorías y capacitación, fortaleciendo la cobertura y acompañamiento en los territorios.",
-    "Acelerar los procesos territoriales pendientes.\nPriorizar con la CGAF la atención a los trámites financieros y reformas presupuestarios, vinculados con pagos pendientes, avales y certificaciones."
+    "Garantizar la continuidad de mentorías y capacitación, fortaleciendo la cobertura y acompañamiento en los territorios."
    ]
   },
   {
@@ -106,17 +105,18 @@ window.DATOS_INVERSION = {
     }
    ],
    "logros": [
-    "Según fuente infoDH con corte a septiembre de 2026 el proyecto E.D.A.S. brinda atención integral a 54.398 Personas Adultas Mayores (PAM), priorizando a quienes se encuentran en situación de pobreza, extrema pobreza y vulnerabilidad, mediante unidades de atención directa y convenios de cooperación técnica y económica, promoviendo la equidad territorial, la reducción de brechas de cobertura y atención, y el ejercicio efectivo de los derechos de esta población prioritaria.",
-    "Al 31 de julio de 2026, el proyecto registró una ejecución presupuestaria del 47%. No obstante, como resultado del proceso de fusión Ministerial y la actualización de la codificación presupuestaria, al 30 de noviembre de 2026 la ejecución se sitúa en el 76,46%."
+    "Según fuente infoDH con corte a noviembre de 2026 el proyecto E.D.A.S. brinda atención integral a 54.724 Personas Adultas Mayores (PAM), priorizando a quienes se encuentran en situación de pobreza, extrema pobreza y vulnerabilidad, mediante unidades de atención directa y convenios de cooperación técnica y económica, promoviendo la equidad territorial, la reducción de brechas de cobertura y atención, y el ejercicio efectivo de los derechos de esta población prioritaria.",
+    "Al 31 de julio de 2026, el proyecto registró una ejecución presupuestaria del 47%. No obstante, como resultado del proceso de fusión Ministerial y la actualización de la codificación presupuestaria, al 11 de diciembre de 2026 la ejecución se sitúa en el 78,16%.",
+    "A la fecha existe un avance de metas programadas del proyecto del 41.65%"
    ],
    "nudos": [
-    "Limitación en la asignación presupuestaria: La asignación de recursos no cubrió la totalidad de los componentes previstos en el proyecto, condicionando su ejecución integral.",
-    "Demoras administrativas derivadas de la fusión ministerial: La obtención de avales para la suscripción de convenios ha experimentado retrasos.\nAdicionalmente, la falta de culminación de los instrumentos habilitantes de la nueva estructura organizacional impide generar los formatos requeridos en el sistema para formalizar los convenios, lo que incide en la ejecución presupuestaria del proyecto.",
-    "Retraso en los estudios para la construcción de centros gerontológicos: La demora en la gestión y entrega de los estudios a cargo de la Dirección de Infraestructura afecta la programación prevista para el proceso de construcción, haciendo necesaria su reprogramación"
+    "La asignación de recursos no cubrió la totalidad de los componentes previstos en el proyecto, condicionando su ejecución integral.",
+    "La integración de las estructuras administrativas y operativas de los ministerios fusionados ha evidenciado diferencias entre los instrumentos normativos y procedimientos institucionales aplicables a la gestión de los procesos. Esta situación ha generado la necesidad de efectuar revisiones, ajustes, reformas y validaciones adicionales para garantizar su adecuada aplicación, ocasionando reprocesos administrativos que inciden en los tiempos de gestión.",
+    "Los tiempos de gestión, revisión y entrega de los estudios técnicos para la construcción de centros gerontológicos, a cargo de la Dirección de Infraestructura, han incidido en el cumplimiento de la programación inicialmente prevista."
    ],
    "acciones": [
-    "Gestión y seguimiento de convenios: Dar seguimiento a la suscripción de la totalidad de convenios previstos para el ejercicio fiscal 2026, a fin de optimizar la ejecución de los recursos asignados y asegurar la prestación de servicios a nivel nacional.",
-    "Seguimiento y control de los servicios: Fortalecer el seguimiento a la prestación de los servicios gerontológicos en el territorio, verificando el cumplimiento de los estándares de calidad y la atención integral a las Personas Adultas Mayores.",
+    "Coordinar con las instancias ministeriales correspondientes para que la asignación del techo presupuestario 2027 considere la ejecución de las actividades previstas conforme la planificación aprobada.",
+    "Notificar a las instancias ministeriales coorespondientes las alertas identificadas para ajuste y/o actualización de la normativa",
     "Reprogramación del proyecto: Actualizar el cronograma de ejecución del proyecto en función de los tiempos reales de implementación, las metas previstas y las condiciones administrativas y operativas, a fin de alinear la planificación con la capacidad efectiva de ejecución."
    ]
   },
@@ -164,10 +164,13 @@ window.DATOS_INVERSION = {
    ],
    "nudos": [
     "El proyecto inició en julio de 2026, coincidiendo con el proceso de fusión institucional, lo que dificultó cumplir los plazos previstos para contratar los servicios de mantenimiento. Por ello, fue necesario reprogramar su ejecución para un período plurianual.",
-    "Capacidad limitada de la Dirección de Infraestructura para elaborar y entregar oportunamente los estudios de factibilidad y demás documentos necesarios retrasó los procesos de contratación de obras y mantenimiento."
+    "Capacidad limitada de la Dirección de Infraestructura para elaborar y entregar oportunamente los estudios de factibilidad y demás documentos necesarios retrasó los procesos de contratación de obras y mantenimiento.",
+    "La falta de contratación oportuna del personal a nivel nacional"
    ],
    "acciones": [
-    "Gestionar el dictamen favorable previo a la emisión de las Certificaciones Presupuestarias Plurianuales para el proceso de Mantenimiento y repotenciación de las Unidades de Atención de los Centros de Desarrollo Infantil Emblemáticos a nivel nacional."
+    "Continuar con la elaboración de los documentos preparatorios para el inicio del proceso de mantenimiento de CDI",
+    "Continuar con la elaboración de los documentos preparatorios para el inicio del proceso de construcción de CDI",
+    "Dar segumiento a la contrataciones del personal para el mes de enero de manera que no afecte a los serviciuos de desarrollo infantil"
    ]
   },
   {
@@ -207,15 +210,15 @@ window.DATOS_INVERSION = {
     }
    ],
    "logros": [
-    "El Proyecto contempla una meta de atención de 3.610 niñas, niños y adolescentes (NNA) para el año 2026, mediante las modalidades de protección especial. Con corte a septiembre de 2026, se reporta una cobertura ejecutada de 3.310 NNA, equivalente al 91,69 % de la meta anual."
+    "El proyecto contempla una meta de atención de 3.610 niñas, niños y adolescentes (NNA) para el año 2026, mediante las modalidades de protección especial. Con corte a noviembre de 2026, se reporta una cobertura ejecutada de 3.295 NNA, equivalente al 91,27 % de la meta anual."
    ],
    "nudos": [
-    "La fusión institucional generó la necesidad de convalidar ante el MDEP los avales emitidos por el MTDH, deteniendo los movimientos presupuestarios desde junio hasta 12 de octubre de 2026, cuando se respondió la convalidación de avales.",
-    "Formatos de convenios pendientes de actualización conforme a la nueva distribución territorial institucional, lo que dificulta la gestión y suscripción de convenios."
+    "La fusión institucional generó la necesidad de convalidar ante el MDEP los avales emitidos para el MTDH, deteniendo los movimientos presupuestarios desde junio hasta 12 de octubre de 2026 cuando se recibió la respuesta, teniendo las EOD tiempo limitado para ejecutar los procesos financieros para el pago de los convenios",
+    "Formatos de convenios 2027 pendientes de actualización de acuerdo a las nuevas directrices institucionales"
    ],
    "acciones": [
-    "El equipo técnico de la Gerencia realizará el seguimiento a nivel nacional de los movimientos presupuestarios, tras la respuesta a la convalidación de avales ante el MEF, a fin de impulsar su reactivación y ejecución oportuna.",
-    "Coordinar la actualización de los formatos conforme a la nueva distribución territorial institucional."
+    "El equipo técnico de la Gerencia realizó el seguimiento a nivel nacional de los movimientos presupuestarios, tras la respuesta a la convalidación de avales ante el MEF, a fin de impulsar su reactivación y ejecución oportuna. Una vez que se cuente con la confirmación de que el sistema eSIGEF se encuentra inactivo por cierre de año fiscal se establecerá el monto para arrastre al 2027 de las obligaciones que quedaron pedientes y de los trámites de pago no ingresados por los cooperantes.",
+    "Se está trabajando conjuntamente entre las Direcciones de la SPE, la Gerencia y la Coord. Jurídica para la actualización de los mismos"
    ]
   },
   {
@@ -256,18 +259,18 @@ window.DATOS_INVERSION = {
    ],
    "logros": [
     "A la fecha se cuenta con una cobertura de 13.345 beneficiarios, en las diferentes modalidades de atención del proyecto.",
-    "Se han realizado 15.917 visitas domiciliarias a nivel nacional, en el marco del seguimiento a las personas beneficiarias del Bono Joaquín Gallegos Lara.",
-    "Durante el mes de octubre el Ministerio de Desarrollo Económico y Productivo (MDEP), aprobó la contratación de 165 partidas por contrato ocasionales, a la fecha se cuenta con 121 contrataciones, las contrataciones restantes se las llevará acabo hasta el día 1 de diciembre del presente año."
+    "Se han realizado 17.922 visitas domiciliarias a nivel nacional, en el marco del seguimiento a las personas beneficiarias del Bono Joaquín Gallegos Lara.",
+    "Durante el mes de octubre el Ministerio de Desarrollo Económico y Productivo (MDEP), aprobó la contratación de 165 partidas por contrato ocasionales, a la fecha se cuenta con 163 contrataciones"
    ],
    "nudos": [
-    "Debido a la fusión ministerial el proceso para la adquisición de las 47 camionetas para el seguimiento a la corresponsabilidad del Bono Joaquín Gallegos Lara, fue rechazado.",
-    "Debido a la fusión existen cambios internos, que han provocado demora en los trámites de obtención de Avales para convenios y la contratación de personal en grupo 73.",
-    "Demora en los procesos administrativos por fusión ministerial los cuales provocan retraso en la ejecución."
+    "El proyecto tenía prevista una cobertura de 14.460 usuarios; sin embargo, a la presente fecha se brinda atención a 13.345 usuarios. Debido al proceso de fusión institucional, no fue posible concretar el incremento de cobertura inicialmente planificado. Por tal motivo, hasta el cierre del ejercicio fiscal 2026 se mantendrá la atención de 13.345 usuarios.",
+    "Debido a la fusión entre Ministerios, se han generado cambios internos que han provocado demoras en los trámites de obtención de avales para el pago de las contrataciones del personal del Grupo de Gasto 73.\n\nAdicionalmente, no fue posible cumplir con la totalidad de las visitas domiciliarias programadas para los usuarios del Bono Joaquín Gallegos Lara, debido a que, como consecuencia del proceso de fusión entre Ministerios, no se concretó la adquisición de las 47 camionetas destinadas a los técnicos para la realización de dichas visitas.",
+    "Se encuentran pendientes 2 contrataciones, las cuales se realizarán en enero de 2027."
    ],
    "acciones": [
-    "Actualmente se ha realizado la devolución de USD 1.491.652,96 valores correspondientes a la adquisición de las 47 camionetas, las cuales no se pudieron comprar por la fusión entre ministerios.",
-    "En reuniones mantenidas se ha solicitado al área financiera remita los requerimientos para ajustes y lineamientos del proceso de planificación sobre todo en los formatos de certificaciones de actividad.",
-    "Se han realizado varias reuniones con el área financiera a fin de contar con los lineamientos y formatos para dar continuidad con los diferentes procesos."
+    "Se cuenta con la convalidación de los avales emitidos por el Ministerio de Desarrollo Económico y Productivo, lo que permitirá a las Direcciones Provinciales y Distritales certificar y comprometer los recursos, así como solicitar los desembolsos correspondientes a las entidades cooperantes con las cuales se han suscrito convenios de cooperación técnico-económica a nivel nacional.\n\nAdemás, el 02 de diciembre de 2026, se realizó la devolución de todos los saldos disponibles de los grupos de gasto 73 y 78 a la Dirección de Inversión, por un monto total de USD 191.986,33.",
+    "Los recursos inicialmente planificados para la adquisición de las 47 camionetas fueron devueltos a la Dirección de Inversión con, por un monto de USD 1.454.242,86 (un millón cuatrocientos cincuenta y cuatro mil doscientos cuarenta y dos dólares con 86/100), debido a que, por los tiempos establecidos y el proceso de fusión institucional, no fue posible completar la actualización de la documentación requerida para continuar con el trámite de solicitud de aval y aprobación de la adquisición",
+    "Las contrataciones que se encuentran pendientes se realizarán en enero de 2027, debido a que en la planificación presupuestaria para dicho año se contempla la disponibilidad de recursos para financiar las 165 partidas incrementadas, así como las 31 partidas que el proyecto ya tenía aprobadas."
    ]
   },
   {
@@ -307,21 +310,19 @@ window.DATOS_INVERSION = {
     }
    ],
    "logros": [
-    "10.792 Formaciones para el Trabajo (FT)",
-    "927 Certificaciones de competencias (CCL)"
+    "110.929 Formaciones para el Trabajo (FT)",
+    "1.111 Certificaciones de competencias (CCL)",
+    "El valor devengado por los convenios firmados de capacitación asciende al 41,02% del valor comprometido en 2026 (263.175 ejecutados, de 638.803,79)"
    ],
    "nudos": [
-    "Formación para el Trabajo: Brecha de 12.993 (6.192 de 19.185)\n\nCertificación de competencias: Brecha de 7.422 ( 484 de 7.906)",
-    "Meta C3: 5.976 en 2026 y 558 en el III trim. No se reportan colocaciones",
-    "Se requiere fortalecer la trazabilidad nominal y la interoperabilidad para el seguimiento de 10.792 FT y 927 CCL.",
-    "III trim.: 1,54% ejecutado de 6,37% programado (24,18%). Persisten brechas acumuladas."
+    "Incumplimiento de metas por baja ejecución del proyecto hasta el mes de octubre (56,97% de la meta)",
+    "Incumplimiento de metas por baja ejecución del proyecto hasta el mes de octubre (18,59% de la meta)",
+    "Falta de apoyo para el levantamiento de información para los TDR de la plataforma mientras duró el contrato del consultor BID. A la fecha se cuenta con un avance del 20%"
    ],
    "acciones": [
-    "Ajustar la programación de Formación para el Trabajo para atender el rezago (Brecha III trim.: 12.993 FT).",
-    "Reforzar la ejecución y programación de Certificación de competencias (Brecha III trim.: 7.422 CCL).",
-    "Fortalecer trazabilidad nominal e interoperabilidad (10.792 FT y 927 CCL acumulados)",
-    "Verificar la vinculación laboral registrada (C3: 558 programadas en III trim).",
-    "Actualizar seguimiento y medidas de recuperación (III trim.: 24,18% de cumplimiento)."
+    "Verificación de vinculación laboral al finalizar el periodo fiscal de los capacitados en el año",
+    "Actualización del dictamen de prioridad para el periodo 2023-2029",
+    "Actualización del dictamen de prioridad para el periodo 2023-2029 con el objeto de cubrir la actividad en el periodo de ejecución del proyecto, considerando que el contrato de crédito finaliza en julio del 2027"
    ]
   },
   {
@@ -355,19 +356,15 @@ window.DATOS_INVERSION = {
     }
    ],
    "logros": [
-    "Se garantiza la continuidad del servicio con la suscripción de 29 Enmiendas: 18 enmiendas de la modalidad de ciudades de acogida y 11 enmiendas de la modalidad de apoyo familiar y custodia familiar, hasta el mes de noviembre de 2026.",
-    "Se obtuvo la actualización del dictamen de prioridad del proyecto con lo cual se garantiza que el proyecto contemple su ejecución hasta el 2027"
+    "Se garantiza la continuidad del servicio con la suscripción de 29 Enmiendas: 18 enmiendas de la modalidad de ciudades de acogida y 11 enmiendas de la modalidad de apoyo familiar y custodia familiar, hasta el mes de febrero de 2027.",
+    "Se obtuvo la actualización del dictamen de prioridad del proyecto con lo cual se garantiza que el proyecto contemple su ejecución hasta el 2027",
+    "Se obtuvo el dictamen plurianual del proyecto con lo cual se garantiza la gestión de certificaciones presupuestarias plurinuales hasta el 2027"
    ],
    "nudos": [
-    "El proceso de fusión ha generado retrasos en los pagos a las Organizaciones de la Sociedad Civil (OSC) y a los consultores del proyecto. Actualmente, la Dirección Financiera trabaja en la regularización de los saldos contables y la emisión de las certificaciones presupuestarias.",
-    "Esta situación ha afectado la ejecución presupuestaria del proyecto y podría requerir un incremento del Plan Anual de Inversiones (PAI) para 2027, superior al inicialmente previsto."
+    "La demora en la aprobación del techo presupuestario ha generado retrasos en los pagos a las Organizaciones de la Sociedad Civil (OSC) y a los consultores del proyecto."
    ],
    "acciones": [
-    "Se gestiona la ampliación del techo presupuestario para garantizar la continuidad de los servicios de las Organizaciones de la Sociedad Civil (OSC) hasta diciembre de 2026, así como la ampliación del plazo de desembolsos ante el ente rector de las finanzas públicas y el Ministerio de Relaciones Exteriores y Movilidad Humana.",
-    "Gestionar el dictamen favorable para la emisión de las certificaciones presupuestarias plurianuales que permitan garantizar la continuidad de los servicios hasta 2027.",
-    "Pendiente de aprobación de reforma de incremento fuente 701.",
-    "Gestionar el dictamen favorable de Certificaciones Presupuestarias Plurianuales para extender contratos de prestación de servicio hasta el 2027",
-    "Pendiente aprobación de la extensión de plazo por 6 meses del contrato de crédito: Responsable MDEP"
+    "Se debe gestionar la actualización del dictamen de prioridad para el 2027 y el incremento de techo presupuestario necesario para atender las obligaciones de pago que no se ejecutan en el 2026"
    ]
   },
   {
@@ -414,23 +411,24 @@ window.DATOS_INVERSION = {
    ],
    "logros": [
     "Continuidad operativa: Mantenimiento de SUUSEN, gestión de alertas, actualización de 55 indicadores y entrega de bases de beneficiarios",
-    "Productos de información: Tablero ENDI en producción y publicación de servicios geográficos con dos mapas temáticos.",
-    "Modernización tecnológica: Diseño de arquitectura de datos, definición del stock tecnológico e implementación de lineamientos de respaldos.",
-    "Mesas Intersectoriales Cantonales: Ejecución de 2.220 MIC, como mecanismos de gobernanza y articulación territorial que promueven la coordinación entre las entidades responsables de la provisión del paquete priorizado de bienes y servicios y los GAD, en el marco de la ENECSDI, así como la ejecución de 222 Planes de Acción Cantonales para abordar las necesidades locales y gestionar acciones orientadas a prevenir y reducir la DCI",
-    "21.472 acciones educomunicacionales ejecutadas a nivel nacional, con la participación de 221.787 beneficiarios, fortaleciendo conocimientos y prácticas saludables para prevenir la Desnutrición Crónica Infantil durante los primeros 1.000 días de vida, mediante la implementación de 222 Planes Locales de Educomunicación a nivel cantonal. (enero- octubre 2026)."
+    "100 % de cobertura territorial, mediante la ejecución de las Mesas Intersectoriales Cantonales (MIC) en los 222 cantones del país, distribuidos en los nueve bloques territoriales.",
+    "23.588 acciones educomunicacionales ejecutadas a nivel nacional, con la participación de 237.825 beneficiarios, fortaleciendo conocimientos y prácticas saludables para prevenir la Desnutrición Crónica Infantil durante los primeros 1.000 días de vida, mediante la implementación de 222 Planes Locales de Educomunicación a nivel cantonal. (enero- noviembre 2026).",
+    "Generación de 10.442 compromisos intersectoriales correspondientes a la microplanificación del cuarto trimestre, de los cuales 6.420 se encuentran cumplidos, alcanzando el 61,48 %.",
+    "Fortalecimiento de la intervención comunitaria mediante 1.060 visitas domiciliarias, 648 charlas directas, 63 talleres, 39 ferias institucionales y otras actividades de sensibilización durante noviembre."
    ],
    "nudos": [
-    "Déficit de talento humano: El Proyecto Nueva Infancia presenta una brecha de talento humano de 153 servidores (57,74%), considerando que su estructura contempla 265 servidores y actualmente cuenta con 112 (42,26%). Este déficit limita la capacidad operativa y técnica del proyecto, así como la cobertura territorial y el cumplimiento oportuno de las metas programadas, lo que consecuentemente esta afectando la calidad en la articulación territorial, la gobernanza local, las acciones educomunicacionales, la gestión de alertas y la ampliación de cobertura del Paquete Priorizado."
+    "Déficit de talento humano: El Proyecto Nueva Infancia presenta una brecha de talento humano de 153 servidores (57,74%), considerando que su estructura contempla 265 servidores y actualmente cuenta con 112 (42,26%). Este déficit limita la capacidad operativa y técnica del proyecto, así como la cobertura territorial y el cumplimiento oportuno de las metas programadas, lo que consecuentemente esta afectando la calidad en la articulación territorial, la gobernanza local, las acciones educomunicacionales, la gestión de alertas y la ampliación de cobertura del Paquete Priorizado.",
+    "Sobrecarga operativa del personal territorial: Algunos analistas han asumido entre tres y cuatro cantones, además de responsabilidades adicionales a las establecidas en sus perfiles.",
+    "Las intervenciones presenciales se restringen a períodos de tres a cinco días al mes en determinados cantones, condicionadas a la disponibilidad presupuestaria y logística.",
+    "Brecha entre alertas gestionadas y efectivamente atendidas, limita la materialización de respuestas oportunas por parte de las instituciones responsables del paquete priorizado.",
+    "La prolongación de los tiempos de revisión de los expedientes de contratación de los servicios ATL y BTL, así como las observaciones formuladas durante la fase preparatoria, limitaron la continuidad de los procedimientos dentro de los plazos previstos para el cierre del ejercicio fiscal 2026."
    ],
    "acciones": [
-    "Reingeniería del Componente 1: Redefinir módulos, productos y prioridades conforme a las necesidades institucionales.",
-    "Fortalecimiento tecnológico: Ampliar la infraestructura y avanzar en la nueva arquitectura de datos y el Data Warehouse.",
-    "Fortalecimiento de la capacidad operativa territorial que permita el cierre de brechas de talento humano para garantizar la cobertura y continuidad de la gestión territorial.",
+    "Mediante Memorando Nro. MTDH-VE-2026-0092-M, de 9 de noviembre de 2026, la Mgs. Andrea Valeria\nHermenejildo de la A, Viceministra Estratégica solicitó a la Sra. Dra. Guisela del Cisne Celi Torres,\nCoordinadora General Administrativa Financiera la autorización para contratar a 153 servidores, así como la\nvalidación de los puestos, perfiles y modalidad de vinculación y la gestión de la certificación presupuestaria\ncorrespondiente. La solicitud comprende 143 puestos territoriales y 10 nacionales.\n\nAdicionalmente con memorando Nro. MTDH-PLNI-2026-0213-M del 10 de diciembre de 2026 la Gerencia remitió a la Subsecretaría de Gestión Territorual la aprobación para la redistribución del personal de territorio a fin de priorizar la atención en los cantones con mayor indice de DCI.",
     "Actualización de la Metodología de los espacios de articulación local con enfoque en resultados.",
     "Fortalecimiento de modelo de gestión territorial, el liderazgo de los GAD y la corresponsabilidad interinstitucional.",
-    "Fortalecimiento de conocimientos técnicos y habilidades blandas para el personal de territorio",
-    "Implementación de estrategias en modalidad virtual y presencial con el apoyo de analistas desde planta central y aliados de la ENECSDI para el cumplimiento de las acciones educacionales a nivel cantonal.",
-    "Ejecución de las fases preparatoria y precontractual de los procesos de contratación pública ATL y BTL y de adquisición de equipos educomunicacionales, para la promoción y difusión de la Estrategia de Cambio Social y de Comportamiento orientada a la prevención y reducción de la DCI, durante 2026."
+    "Fortalecimiento de los mecanismos de articulación interinstitucional y seguimiento a las alertas gestionadas, a fin de promover su atención efectiva por parte de las instituciones responsables de la provisión del paquete priorizado de bienes y servicios. Complementariamente, se fortalecerán los conocimientos técnicos y las habilidades blandas del personal territorial.",
+    "Mediante Memorando Nro. MTDH-PLNI-2026-0211-M, de 10 de diciembre de 2026, se remitieron al Viceministerio Estratégico las aclaraciones y sustentos correspondientes al proceso ATL.\nPara el 11 de diciembre de 2026 se prevé remitir la respuesta a las observaciones formuladas al proceso BTL.\nAdicionalmente se solicitó la liquidación de las certificaciones presupuestarias anuales y plurianuales correspondientes."
    ]
   },
   {
@@ -470,34 +468,26 @@ window.DATOS_INVERSION = {
     }
    ],
    "logros": [
-    "En ejecución de la convocatoria 2025, a la fecha se efectuaron desembolsos por USD 5.96 millones, correspondientes a 74 proyectos financiados, beneficiando a 14.092 familias.",
+    "En ejecución de la convocatoria 2025, a la fecha se efectuaron desembolsos por USD 5.96 millones, correspondientes a 74 subproyectos financiados, beneficiando a 14.092 familias.",
     "Realización de la Convocatoria 2026, con un registro de 820 postulaciones orientada al financiamiento de iniciativas productivas, artesanales y turísticas.",
-    "En ejecución de la convocatoria 2026 al momento se tiene 30 subproyectos aprobados en 2 comités, con un monto de USD 5,52 millones aprox",
+    "En ejecución de la convocatoria 2026 al momento se tiene 30 subproyectos aprobados en 2 comités, con un monto de USD 5,52 millones aprox.",
     "8 manifestaciones culturales con diagnósticos para medidas de salvaguardia de los Pueblos Indígena, Afro ecuatoriano y Montubio.",
     "10 encuentros de reactivación económica y revitalización cultural para Pueblos y Nacionalidades.",
     "6 talleres de formación financiera con enfoque intercultural dirigidos a Pueblos y Nacionalidades.",
-    "Articulación con MSP para certificación por competencias laborales de parteras y recolectores de yerbas.",
+    "Se realizan al menos 4 estrategías impllmentadas para promover, conservar y fortalecer los conocimientos, prácticas y saberes de la medicina ancestral de los pueblos y nacionalidades",
     "Análisis de las metas e indicadores del PDI en Fortalecer capacidades para la gobernanza, el desarrollo económico territorial y la reducción de la pobreza de pueblos, nacionalidades, afro ecuatorianos y montubios."
    ],
    "nudos": [
     "El proceso de fusión institucional y la demora en la designación de la nueva Autoridad, generaron retrasos en la ejecución.",
     "Riesgo de retrasos en las etapas de evaluación, aprobación, suscripción de convenios y desembolso.",
     "Elevada demanda de financiamiento frente a la disponibilidad presupuestaria.",
-    "Necesidad de fortalecer la capacidad institucional para procesar y dar seguimiento oportuno a los expedientes.",
-    "Necesidad de fortalecer el seguimiento físico, financiero y territorial de los subproyectos.",
-    "Todas las acciones del componente 3 se encuentran desfinanciadas (a excepción de eventos realizados en el 1er semestre 2026). Su cumplimiento corresponde a gestión directa del personal de la Dirección de Fortalecimiento, o incluyéndolas en otros proyectos e iniciativas.",
-    "La gestión del levantamiento de medidas de salvaguarda del patrimonio cultural de los Pueblos y Nacionalidades es competencia de los GAD.",
     "Las metas de los indicadores del componente 4 se concentran en el cuarto trimestre de 2026, lo que reduce la ventana de ejecución y coincide con el cierre del ejercicio fiscal."
    ],
    "acciones": [
-    "Continuar con el proceso de financiamiento de los subproyectos aprobados de la Convocatoria 2025 – 2026",
-    "Seguimiento del proceso de financiamiento y de expedientes pendientes de desembolso, priorizando los procesos que cuenten con factibilidad favorable y aprobación de Comité.",
-    "Fortalecer la capacidad institucional, el seguimiento físico, financiero y territorial de los proyectos.",
-    "Mantener una priorización institucional de los recursos 2026–2029, considerando la elevada demanda de la Convocatoria 2026 y la necesidad de acelerar la ejecución.",
-    "Coordinación de acciones en territorio con los actores gubernamentales y locales para el cumplimiento de los procesos de revitalización de lenguas y patrimonios.",
-    "Articulación interinstitucional para la impartición de las capacitaciones en las temáticas definidas en el PDI: tributación, gestión empresarial y gestión pública.",
-    "Definición y oficialización de las 15 parroquias que recibirán la capacitación en 2026.",
-    "Gestión de la certificación presupuestaria para viáticos y logística territorial."
+    "Continuar con el proceso de revisión para financiamiento de los subproyectos aprobados de la Convocatoria 2025.",
+    "Proceso de selección y calificación en las diferentes etapas de las postulaciones presentadas y Seguimiento del proceso de financiamiento priorizando los procesos que cuenten con factibilidad favorable y aprobación de Comité.\n\nAdicional se esta realizando un sistema informático que permitará tener un puntaje de calificación para posterior financiamiento.",
+    "Con el propósito de fortalecer la ejecución del Proyecto de Desarrollo Integral de Pueblos y Nacionalidades, Afroecuatorianos y Montubios del Ecuador, en el marco de la Convocatoria 2026, se gestionó la suscripción del Convenio Interinstitucional entre el Ministerio del Trabajo y Desarrollo Humano (MTDH) y BANECUADOR B.P., mediante el cual se viabilizó el financiamiento de seis subproyectos seleccionados, con una inversión aprobada de USD 1.136.314,62.\nDe los cuales 3 subproyectos se encuentran con el primer desembolso y los 3 restatantes están pendiente de entregar las garantías para suscripción de convenios.",
+    "Durante el mes de noviembre se han iniciado acercamientos con el SECAP para gestionar los mecanismos y recursos que permitan desarrollar los procesos de capacitación contemplados en el PDI.\nMediante Oficio Nro. SECAP-DDP-2026-0007-O se remitieron los comentarios de SECAP para generar los aspectos metodológicos y de contenido para iniciar con impartir las capacitaciones."
    ]
   },
   {
@@ -530,14 +520,16 @@ window.DATOS_INVERSION = {
      "devengado": 91966.8
     }
    ],
-   "logros": [],
+   "logros": [
+    "A la presente fecha se han pagado mediaciones de convenios suscritos en años anteriores con financiamiento del proyecto de arrastre y liquidaciones de haberes al personal cesante"
+   ],
    "nudos": [
-    "Pago de Arrastres",
-    "Proceso en Mediación"
+    "La fusión institucional ocasióno que se retomen las acciones pertinentes para la codificación de recursos en el mes de octubre de 2026, por lo cual las EOD tuvieron tiempo limitado para ejecutar",
+    "Contrato de mantenimiento de la casa hogar Infanto Juvenil Femenino de Guayaquil en mediación"
    ],
    "acciones": [
-    "Pago de arrastres de convenios, egreso de personal y contrato de mantenimiento del centro infanto juvenil femenino de Guayaquil",
-    "Centro Infanto Juvenil Femenino Guayaquil: Contrato inmerso en el Proceso de Mediación Nro. 0788-DNCM-2025-QUI. Se remitió el expediente del proceso certificado a la Coordinación de Asesoría Jurídica para la revisión y emisión del informe jurídico. / Se encuentra en trámite la elaboración del acto administrativo para designación de administrador de contrato./ Actualmente, se cuenta con la disponibilidad de recursos confirmada por el MEF y su inclusión autorizada por Presidencia en el Plan Anual de Inversión (PAI)."
+    "Una vez que se cuente con la confirmación de que el sistema eSIGEF se encuentra inactivo por cierre de año fiscal se establecerá el monto para arrastre al 2027 de las obligaciones que quedaron pedientes y de los trámites de pago no ingresados por los cooperantes.",
+    "Centro Infanto Juvenil Femenino Guayaquil: Contrato inmerso en el Proceso de Mediación Nro. 0788-DNCM-2025-QUI. Se remitió el expediente del proceso certificado a la Coordinación de Asesoría Jurídica para la revisión y emisión del informe jurídico. Actualmente, se cuenta con la disponibilidad de recursos confirmada por el MEF y su inclusión autorizada por Presidencia en el Plan Anual de Inversión (PAI)."
    ]
   },
   {
@@ -571,15 +563,13 @@ window.DATOS_INVERSION = {
     }
    ],
    "logros": [
-    "4.686 ex servidores o ex trabajadores beneficiados por un monto de $229.841.799,89, desglosados de la siguiente manera:\n\nMinisterio de Educación, Deporte y Cultura\nEfectivo: USD 51.458.296,17 — 1.218 beneficiarios\nBonos del Estado: USD 114.133.877,50 — 2.275 beneficiarios\n\nMinisterio de Salud Pública\nEfectivo: USD 28.792.396,22 — 477 beneficiarios\nBonos del Estado: USD 2.265.600,00 — 44 beneficiarios\n\nOtras instituciones del PGE\nEfectivo: USD 11.613.412,50 — 216 beneficiarios\nBonos del Estado: USD 21.578.217,50 — 456 beneficiarios"
+    "5.012 ex servidores o ex trabajadores beneficiados por un monto de $242.599.646,89, desglosados de la siguiente manera:\n\nMinisterio de Educación, Deporte y Cultura\nEfectivo: USD 60.603.148,67 — 1.456 beneficiarios\nBonos del Estado: USD 114.133.877,50 — 2.275 beneficiarios\n\nMinisterio de Salud Pública\nEfectivo: USD 30.296.453,72 — 517 beneficiarios\nBonos del Estado: USD 2.265.600,00 — 44 beneficiarios\n\nOtras instituciones del PGE\nEfectivo: USD 13.722.349,5 — 264 beneficiarios\nBonos del Estado: USD 21.578.217,50 — 456 beneficiarios"
    ],
    "nudos": [
-    "Limitada asignación presupuestaria causa retrasos en el pago de la compensación jubilar. La deuda total pendiente alcanza aproximadamente USD 635.241.205,60 para 13.387 beneficiarios (corte 05 de octubre de 2026).",
-    "El proyecto “Gestión del Subsistema de Empleo en el Servicio Público”, cuenta con dictamen de prioridad hasta el año 2026; por lo que, de no contar con un nuevo proyecto de inversión no se garantizaría la continuidad del pago de las compensaciones jubilares"
+    "Limitada asignación presupuestaria causa retrasos en el pago de la compensación jubilar. La deuda total pendiente alcanza aproximadamente USD 657.180.200,10 para 13.827 beneficiarios (corte 19 de noviembre de 2026)."
    ],
    "acciones": [
-    "El Ministerio de Trabajo y Desarrollo Humano mantiene gestiones permanentes ante el Ministerio de Desarrollo Económico y Productivo para lograr la asignación de un presupuesto superior al de ejercicios fiscales anteriores, con el propósito de ampliar la cobertura de beneficiarios, reducir la deuda acumulada, garantizar la sostenibilidad y continuidad de los pagos correspondientes a la compensación jubilar.",
-    "Con el propósito de dar continuidad al pago de las compensaciones jubilares, se realizan gestiones internas para reorientar los saldos no ejecutados de los proyectos de inversión hacia el Proyecto “Gestión del Subsistema de Empleo en el Servicio Público”, por un monto de USD 4.198.569,50, a fin de disponer de los recursos necesarios para atender estas obligaciones."
+    "El Ministerio de Trabajo y Desarrollo Humano mantiene gestiones permanentes ante el Ministerio de Desarrollo Económico y Productivo para lograr la asignación de un presupuesto superior al de ejercicios fiscales anteriores, con el propósito de ampliar la cobertura de beneficiarios, reducir la deuda acumulada, garantizar la sostenibilidad y continuidad de los pagos correspondientes a la compensación jubilar."
    ]
   },
   {
@@ -620,17 +610,15 @@ window.DATOS_INVERSION = {
    ],
    "logros": [
     "Dictamen Favorable a la modificación presupuestaria de inclusión y transferencia de recursos para el pago de obligaciones del proyecto, emitida mediante Oficio Nro. PR-SSDP-2026-0333-O de 02 de marzo de 2026 por la Subsecretaría General de Planificación",
-    "Reforma a favor del proyecto validada por la Dirección Financiera Con Memorando Nro. MDH-CGAF-DF-2026-1495-M de 20 de mayo de 2026",
-    "Emisión de las Certificaciones PAPP-POA 2026 para pago del CONTRATO Nro. MIES-SDII-2023-001, CDI Nuevo Ecuador - Durán y CONTRATO Nro. MIES-SDII-2023-003, CDI César Plaza Monzón - Esmeraldas con Memorando Nro. MDH-CGPGE-DP-2026-0596-M de 23 de junio de 2026 por la Dirección de Planificación,"
+    "Se gestiona las Certificaciones PAPP-POA 2026 para pago del CONTRATO Nro. MIES-SDII-2023-001, CDI Nuevo Ecuador - Durán y CONTRATO Nro. MIES-SDII-2023-003, CDI César Plaza Monzón - Esmeraldas con Memorando Nro. MDH-CGPGE-DP-2026-0596-M de 23 de junio de 2026 por la Dirección de Planificación,"
    ],
    "nudos": [
-    "Contrato MIES-SDII-2023-001 (construcción CDI Nuevo Ecuador en Durán)\nDemora en la certificación presupuestaria por parte de la Dirección Financiera para gestionar el pago de la planilla.\nEntrega de las pólizas vigentes por parte del contratista\nFinalizar el proceso en el SOCE",
     "Contrato MIES-SDII-2023-002 (construcción CDI, sector los girasoles, cantón La Libertad):\nInterposición presentada en el contencioso administrativo por el Contratista al acto administrativo de terminación unilateral.\nLa obra está en riesgo de que se deteriore, sufra vandalismo, robo o invasión del predio.",
-    "Contrato MIES-SDII-2023-003 (construcción CDI César Plaza Monzón en Esmeraldas):\nDemora en la certificación presupuestaria por parte de la Dirección Financiera para el pago de la planilla Nro. 5.\nEsta pendiente por entregar la planilla Nro. 6 por parte del contratista.\nEntrega de las pólizas vigentes por parte del contratista\nLa falta de pago debido a la demora en la emisión de la certificación presupuestaria genera la alerta para el funcionamiento del CDI, ya que el contratista adeuda el transformador y proveedor de este pretender retirarlo."
+    "Contrato MIES-SDII-2023-003 (construcción CDI César Plaza Monzón en Esmeraldas):\nDemora en la certificación presupuestaria por parte de la Dirección Financiera para el pago de la planilla Nro. 5.Esta pendiente por entregar la planilla Nro. 6 por parte del contratista.\nEntrega de las pólizas vigentes por parte del contratista.\nLa falta de pago debido a la demora en la emisión de la certificación presupuestaria genera la alerta para el funcionamiento del CDI, ya que el contratista adeuda el transformador y proveedor de este pretender retirarlo."
    ],
    "acciones": [
-    "Gestionar el pago de obligaciones de años anteriores de los Contratos MIES-SDII-2023-001 (construcción CDI Nuevo Ecuador en Durán) y MIES-SDII-2023-003 (construcción CDI César Plaza Monzón en Esmeraldas).",
-    "Finalizada la construcción del CDI del sector los girasoles del cantón La Libertad, se deberá constatar la implementación y montaje del mobiliario."
+    "Finalizada la construcción del CDI del sector los girasoles del cantón La Libertad, se deberá constatar la implementación y montaje del mobiliario.",
+    "Gestionar el dictamen de arrastre del proyecto para el 2027 para continuar con los tramites de los procesos de pago"
    ]
   },
   {
@@ -729,12 +717,10 @@ window.DATOS_INVERSION = {
     "Emisión de lineamientos para la finalización de la ejecución del presupuesto del proyecto."
    ],
    "nudos": [
-    "Debido al proceso de fusión no se ha podido ejecutar las liquidaciones del personal cesante del proyecto, se están realizando las reformas presupuestarias correspondientes para cubrir los saldos de estas obligaciones pendientes."
+    "Falta de envío de la información de las liquidaciones pendientes por parte de las Direcciones Provinciales y Distritales lo que ocasionó que al cierre del presente ejercicio fiscal no se paguen todas las liquidaciones"
    ],
    "acciones": [
-    "Transferencia de información técnico y financiero del proyecto previo a su finalización, cierre o baja.",
-    "Proceso de cierre o baja del proyecto, una vez que se cuente con el acta definitiva de los 25 CDI.",
-    "Gestionar el cierre de contrato de crédito."
+    "Gestionar el 2027 el dictámen de arrastre para poder cumplir con los pagos de liquidaciones rezagadas del 2026"
    ]
   },
   {
@@ -775,7 +761,7 @@ window.DATOS_INVERSION = {
    ],
    "acciones": [
     "Seguimiento a la gestión de pagos: Coordinar y dar seguimiento al pago de las liquidaciones de personal de las EODS que reportaron pasivos a nivel nacional, conforme a la disponibilidad presupuestaria y los procedimientos establecidos.",
-    "Gestión de un nuevo proyecto de arrastre: Gestionar la activación de un nuevo arrastre para el año 2027 que permita atender las obligaciones pendientes por convenios, contratación pública y viáticos del equipo técnico, a fin de completar los pagos y avanzar en el cierre del ciclo del proyecto de inversión, conforme a los lineamientos vigentes."
+    "Gestión de un nuevo proyecto de arrastrepara el año 2027 que permita atender las obligaciones pendientes por convenios, contratación pública y viáticos del equipo técnico, a fin de completar los pagos y avanzar en el cierre del ciclo del proyecto de inversión, conforme a los lineamientos vigentes."
    ]
   },
   {
@@ -809,27 +795,34 @@ window.DATOS_INVERSION = {
     }
    ],
    "logros": [
-    "Se remitió el expediente con los formularios para la calificación del entonces MTDH como OEC, previo al proceso de fusión institucional.",
-    "Se impulsó la profesionalización del talento humano: 193 Licenciadas en educación, 21 Tecnólogas DII y EI, 267 personas graduadas en carreras afines a los servicios sociales, 126 servidores/as continúan en proceso de profesionalización y 47 servidores obtuvieron su títulos de cuarto nivel.",
-    "A través de la Plataforma de formación continua se implementaron 45 cursos (9 nuevos y 36 réplicas), alcanzando a 111.477 participantes matriculados entre enero y septiembre 2026, consolidando a la plataforma como herramienta institucional de capacitación virtual.",
-    "Se fortaleció la gestión institucional mediante la implementación del módulo de Gestión del Talento Humano en SIEPP y el desarrollo de dos módulos para los servicios CDI y CNH, orientados a mejorar el registro, la atención y el seguimiento, en coordinación con las áreas responsables y con implementación progresiva en proceso de validación.",
-    "Se fortaleció la plataforma de Validación de Perfiles (versión 2.5) mediante la actualización de cuatro módulos: Aspirante, Soporte, Validación de Actas y Cooperante, orientados a optimizar el registro, la atención de requerimientos, el control documental y el seguimiento de las entidades cooperantes.",
-    "Se fortaleció el soporte operativo mediante capacitaciones virtuales al personal de CDI y CNH, la atención de 845 requerimientos de soporte y la realización de 68 asistencias presenciales durante agosto y septiembre de 2026."
+    "Luego del pronunciamiento favorable para la calificación como Organismo Evaluador de la Conformidad - OEC del MTDH, se remitió el expediente con los formularios para realizar la Certificación por Competencias Laborales del personal que presta los Servicios Sociales.",
+    "Notificación de la Auditoría para la renovación de la Resolución como Operador de Capación Continua - OCC",
+    "Se impulsó la profesionalización del talento humano: 193 Licenciadas en educación, 15 Tecnólogas DII, 54 en Educación Inicial, 404 personas graduadas en carreras afines a los servicios sociales, 156 servidores/as continúan en proceso de profesionalización y 56 servidores obtuvieron su títulos de cuarto nivel.",
+    "A través de la Plataforma de formación continua se implementaron 62 cursos (13 nuevos y 49 réplicas), alcanzando a 148.098 participantes matriculados entre enero al 11 de Diciembre 2026, consolidando a la plataforma como herramienta institucional de capacitación virtual.",
+    "Se fortaleció la gestión institucional mediante la implementación del módulo de Gestión del Talento Humano en SIEPP v3, mejorando el registro, actualización, consulta y seguimiento del personal vinculado a los servicios de Desarrollo Infantil Integral, así como la gestión de su distribución territorial y la asignación de unidades de atención.",
+    "Se fortalecieron los módulos correspondientes a los servicios de Centros de Desarrollo Infantil (CDI) y Creciendo con Nuestros Hijos (CNH), orientados al seguimiento nominal de niños, niñas y mujeres gestantes, facilitando el registro de las intervenciones del personal operativo y la gestión documental del personal técnico.",
+    "Se avanzó en el fortalecimiento del módulo de Vinculación Familiar, mediante la actualización de los procesos de diagnóstico comunitario, registro de integrantes, asignación de familias y acompañamiento familiar, incorporando mejoras para el seguimiento de las intervenciones, la aplicación de instrumentos técnicos y la trazabilidad de la información.",
+    "Se fortaleció la gestión de proveedores de alimentación de los servicios CDI mediante mejoras en los procesos de registro, consulta y seguimiento de proveedores, representantes legales, sucursales, contratos e información histórica, facilitando el control administrativo y documental.",
+    "Se fortaleció la Plataforma de Validación de Perfiles v2.5 mediante la actualización de cuatro módulos: Aspirante, Soporte, Validación de Actas y Cooperante, orientados a optimizar el registro, la atención de requerimientos, el control documental y el seguimiento de las entidades cooperantes."
    ],
    "nudos": [
-    "Se obtuvo un pronunciamiento favorable para continuar con el proceso de reconocimiento del Ministerio de Trabajo y Desarrollo Humano (MTDH) como Organismo Evaluador de la Conformidad (OEC), así como para dar continuidad a su gestión como Operador de Capacitación (OCC). No obstante, se informó que se realizará una actualización a la normativa y a los formularios, lo cual podría afectar el cumplimiento del indicador de la calificación como OEC del proyecto INNOVAMTDH correspondiente a 2026.",
     "La falta de designación del Gerente del Proyecto INNOVAMTDH constituye un factor crítico para la gestión integral, la continuidad de las actividades planificadas y el cumplimiento de los objetivos e indicadores establecidos. Esta situación limita la conducción estratégica, la coordinación interinstitucional, el seguimiento de los procesos y la toma oportuna de decisiones.",
-    "Retrasos en el despacho de la documentación requerida para continuar con los procesos de adquisición de equipos informáticos mediante Catálogo Electrónico e Ínfima Cuantía, los cuales se encuentran actualmente en revisión por parte de la Dirección de Compras Públicas, de mantenerse esta situación, podrían generarse nuevas demoras en la ejecución de las actividades y en el cumplimiento de los plazos previstos, por lo que resulta necesario gestionar la designación de un responsable que garantice la conducción y el seguimiento oportuno del proyecto."
+    "Falta de adquisición de los equipos informáticos requeridos para el desarrollo de las actividades del proyecto, situación que limita la disponibilidad de los recursos tecnológicos necesarios para su adecuada ejecución y podría afectar el cumplimiento de las actividades y los plazos previstos.",
+    "Necesidad de fortalecer la calidad, actualización y consistencia de la información registrada por los equipos territoriales, así como la apropiación de las funcionalidades implementadas.",
+    "Dependencia de la revisión, validación y aprobación de los requerimientos funcionales por parte de las áreas responsables de los servicios, previo a su implementación definitiva.",
+    "Necesidad de mantener actualizada la información contractual y administrativa de los proveedores, así como garantizar la consistencia de los registros generados en territorio.",
+    "Necesidad de reducir las incidencias operativas recurrentes y fortalecer la autonomía de los usuarios en el manejo de las funcionalidades de la plataforma."
    ],
    "acciones": [
-    "Continuar con el proceso de reconocimiento como Organismo Evaluador de la Conformidad (OEC) para la certificación de competencias laborales del personal que presta los servicios sociales, una vez que se actualice la normativa de la Subsecretaría de Cualificaciones Profesionales y Gestión Artesanal.",
-    "Definir según las directrices de la Subsecretaría de Cualificaciones Profesionales y Gestión Artesanal, la nueva estructura del Comité de Certificación debido a que hubo cambios de personal que figuraba dentro del comité.",
-    "Coordinar los eventos de graduación de la primera Cohorte dual focalizada, de la Tecnología Superior en Educación Inicial a nivel Nacional.",
-    "Implementar 3 cursos nuevos en la Plataforma de Formación Continua, de acuerdo con las necesidades de capacitación identificadas por las diferentes subsecretarías del Ministerio.",
-    "Ejecutar 6 cursos réplica, para ampliar la cobertura de la oferta formativa y fortalecer las competencias técnicas y operativas del talento humano institucional.",
-    "Coordinar con los equipos de CDI, CNH y Validación de Perfiles un cronograma de revisión y aprobación de módulos y actualizaciones, priorizando las observaciones que incidan en los procesos institucionales.",
-    "Planificar la habilitación progresiva de las funcionalidades aprobadas, incluyendo la comunicación a los usuarios, el seguimiento de incidencias y la definición de mecanismos de contingencia.",
-    "Consolidar y evaluar los resultados alcanzados, fortalecer la capacitación a usuarios según las necesidades identificadas y verificar el cumplimiento de los entregables e indicadores respecto de las metas anuales establecidas."
+    "Realizar el proceso de testificación previo a la calificación como OEC del MTDH.",
+    "Coordinar la fecha y condiciones para la realización del proceso de auditoría presencial.",
+    "Incentivar al personal ingresar a la propuesta académica de profesionalización relacionada con los servicios sociales del MTDH.",
+    "Gestionar el proceso de adquisición de los equipos informáticos requeridos, a fin de garantizar su disponibilidad oportuna y evitar afectaciones en el desarrollo de las actividades y el cumplimiento de los objetivos del proyecto.",
+    "Fortalecer los mecanismos de control y calidad de la información, realizar capacitaciones focalizadas y coordinar con los responsables nacionales, zonales y distritales la actualización permanente de los registros.",
+    "Establecer un cronograma coordinado de revisión, validación, aprobación e implementación progresiva de funcionalidades, priorizando aquellas que generen mayor impacto en la gestión de los servicios.",
+    "Finalizar las pruebas funcionales, validar los instrumentos de registro y seguimiento, garantizar la conservación de la información histórica e implementar progresivamente las funcionalidades aprobadas.",
+    "Consolidar los mecanismos de validación de información, fortalecer la trazabilidad contractual y coordinar con los responsables funcionales la revisión y actualización periódica de los registros.",
+    "Planificar la habilitación progresiva de las funcionalidades aprobadas, fortalecer los mecanismos de soporte, elaborar guías prácticas y realizar el seguimiento de incidencias y requerimientos funcionales."
    ]
   },
   {
@@ -856,11 +849,14 @@ window.DATOS_INVERSION = {
      "devengado": 3745.08
     }
    ],
-   "logros": [],
+   "logros": [
+    "Se realizó el pago de la liquidación de haberes correspondiente a cinco exanalistas, de los siete casos solicitados por la Dirección de Administración del Talento Humano."
+   ],
    "nudos": [
     "Pago de arrastres"
    ],
    "acciones": [
+    "Realizar las gestiones pertinentes, a fin de viabilizar nuevos recursos para dar continuidad al proceso de liquidación de haberes de los dos exanalistas pendientes, hasta completar el pago correspondiente, y posterior proceder con el cierre del proyecto.",
     "Pago de liquidaciones de personal"
    ]
   },
@@ -910,15 +906,13 @@ window.DATOS_INVERSION = {
     }
    ],
    "logros": [
-    "Mediante Oficio Nro. PR-SSDP-2026-0722-O del 20 de mayo de 2026, la Subsecretaría de Planificación de la Presidencia de la República emitió dictamen favorable a la modificación presupuestaria de inclusión y transferencia de recursos para el pago de obligaciones del Proyecto Infancia con Futuro por un monto de $ 31.596,81",
-    "Se gestionaron un total de 33 expedientes de liquidaciones de haberes y se han cancelados los rubros de viáticos y fondos de reserva pendientes."
+    "Mediante Oficio Nro. PR-SSDP-2026-0722-O del 20 de mayo de 2026, la Subsecretaría de Planificación de la Presidencia de la República emitió dictamen favorable a la modificación presupuestaria de inclusión y transferencia de recursos para el pago de obligaciones del Proyecto Infancia con Futuro por un monto de $ 31.596,81\nSe gestionaron un total de 33 expedientes de liquidaciones de haberes y se han cancelados los rubros de viáticos y fondos de reserva pendientes."
    ],
    "nudos": [
-    "Durante el tercer trimestre del presente ejercicio fiscal se recopilaron 15 expedientes correspondientes a liquidaciones de ex servidores, los cuales fueron remitidos a la Dirección de Administración del Talento Humano para el cálculo de haberes correspondiente, no obstante, debido al proceso de fusión institucional con el Ministerio del Trabajo y las gestiones administrativas derivadas de este proceso, no fue posible concluir el cálculo y continuar con el trámite de pago dentro del período reportado.\nEn consecuencia, las liquidaciones se mantienen pendientes de procesamiento, a la espera del cálculo total del bloque de liquidaciones solicitadas, lo que incidió en el cumplimiento de la meta programada para el tercer trimestre."
+    "En finales del mes de noviembre de 2026, la Dirección de Administración de Talento Humao remitio la liquidaciones de haberes del Proyecto Infancia con Futuro por valores superiores al disponible y al techo presupuestaria asignado para el 2026."
    ],
    "acciones": [
-    "Gestionar con la Dirección de Administración de Talento Humano el cálculo de haberes y pago de los 15 expedientes pendientes a fin de poder financiar los rubros correspondientes para el pago de las obligaciones con ex servidores.",
-    "Asegurar la trazabilidad documental de las gestiones realizadas."
+    "Se solicitará la inclusión del proyecto en el PAI del ejercicio fiscal 2027 por el total de liquidaciones pendientes; adicionalente con memorando Nro. MTDH-SGTP-2026-0214-M del 03 de diciembre del 2026 se solicitó a la Coordinación de Planificación la devolución del saldo disponible por el valor USD 348,19"
    ]
   }
  ]
