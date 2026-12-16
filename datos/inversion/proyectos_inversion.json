@@ -1,9 +1,9 @@
 {
- "fecha_corte": "2026-12-15",
- "fecha_corte_texto": "15 de diciembre de 2026",
+ "fecha_corte": "2026-12-16",
+ "fecha_corte_texto": "16 de diciembre de 2026",
  "corte_avance_fisico": "III trimestre 2026",
  "ejercicio_fiscal": 2026,
- "generado": "2026-12-15 10:13",
+ "generado": "2026-12-16 11:22",
  "proyectos": [
   {
    "nombre": "MECANISMO PARA EL FORTALECIMIENTO DE CAPACIDADES Y POTENCIALIDADES PARA LA JUVENTUD JÓVENES EN ACCIÓN",
@@ -15,18 +15,18 @@
    "ejecutado_historico": 86591782.05,
    "pct_ejecucion_historica": 10.33,
    "avance_fisico": 8.63,
-   "codificado": 657626682.51,
+   "codificado": 653626682.51,
    "certificado": 4581.04,
-   "compromiso": 631009758.68,
-   "devengado": 631004060.24,
-   "disponible": 18011646.98,
-   "pct_ejecucion": 95.95,
+   "compromiso": 631806626.16,
+   "devengado": 631800927.72,
+   "disponible": 17214779.5,
+   "pct_ejecucion": 96.66,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 100577.71,
-     "devengado": 63598.92
+     "devengado": 71266.4
     },
     {
      "grupo": "73",
@@ -37,8 +37,8 @@
     {
      "grupo": "78",
      "descripcion": "Transferencias y donaciones para inversión",
-     "codificado": 657434400.0,
-     "devengado": 630865600.0
+     "codificado": 653434400.0,
+     "devengado": 631654800.0
     },
     {
      "grupo": "84",
@@ -80,16 +80,16 @@
    "avance_fisico": 41.12,
    "codificado": 8480060.99,
    "certificado": 107343.0,
-   "compromiso": 7114639.61,
-   "devengado": 6816748.74,
-   "disponible": 1047761.11,
-   "pct_ejecucion": 80.39,
+   "compromiso": 7300395.62,
+   "devengado": 7002504.75,
+   "disponible": 862879.9,
+   "pct_ejecucion": 82.58,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 4392030.5,
-     "devengado": 3509173.98
+     "devengado": 3694929.99
     },
     {
      "grupo": "73",
@@ -132,16 +132,16 @@
    "avance_fisico": 74.39,
    "codificado": 8004373.74,
    "certificado": 5000.0,
-   "compromiso": 6005856.41,
-   "devengado": 6005856.41,
-   "disponible": 1993517.33,
-   "pct_ejecucion": 75.03,
+   "compromiso": 6260528.63,
+   "devengado": 6260528.63,
+   "disponible": 1738845.11,
+   "pct_ejecucion": 78.21,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 7999372.74,
-     "devengado": 6005856.41
+     "devengado": 6260528.63
     },
     {
      "grupo": "73",
@@ -185,16 +185,16 @@
    "avance_fisico": 7.34,
    "codificado": 5632873.47,
    "certificado": 420617.28,
-   "compromiso": 3853798.03,
-   "devengado": 3024097.51,
-   "disponible": 942670.88,
-   "pct_ejecucion": 53.69,
+   "compromiso": 3897063.0,
+   "devengado": 3067362.48,
+   "disponible": 899405.91,
+   "pct_ejecucion": 54.45,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 722809.37,
-     "devengado": 547168.56
+     "devengado": 590433.53
     },
     {
      "grupo": "73",
@@ -222,6 +222,46 @@
    ]
   },
   {
+   "nombre": "PROYECTO DE GESTIÓN DEL SUBSISTEMA DE EMPLEO EN EL SERVICIO PÚBLICO",
+   "cup": "113150000.0000.388033",
+   "objetivo": "Mejorar la calidad de los servicios prestados por las instituciones de la Función Ejecutiva, otras funciones del Estado y entidades creadas por la Constitución o la ley.",
+   "monto_total": 1918278698.33,
+   "fecha_inicio": "2023-01-01",
+   "fecha_fin": "2026-12-31",
+   "ejecutado_historico": 704002141.93,
+   "pct_ejecucion_historica": 36.7,
+   "avance_fisico": 12.17,
+   "codificado": 4530163.29,
+   "certificado": 0.0,
+   "compromiso": 508287.78,
+   "devengado": 508287.78,
+   "disponible": 4021875.51,
+   "pct_ejecucion": 11.22,
+   "grupos_gasto": [
+    {
+     "grupo": "71",
+     "descripcion": "Gastos en personal para inversión",
+     "codificado": 4528001.27,
+     "devengado": 506125.76
+    },
+    {
+     "grupo": "99",
+     "descripcion": "Otros pasivos",
+     "codificado": 2162.02,
+     "devengado": 2162.02
+    }
+   ],
+   "logros": [
+    "5.012 ex servidores o ex trabajadores beneficiados por un monto de $242.599.646,89, desglosados de la siguiente manera:\n\nMinisterio de Educación, Deporte y Cultura\nEfectivo: USD 60.603.148,67 — 1.456 beneficiarios\nBonos del Estado: USD 114.133.877,50 — 2.275 beneficiarios\n\nMinisterio de Salud Pública\nEfectivo: USD 30.296.453,72 — 517 beneficiarios\nBonos del Estado: USD 2.265.600,00 — 44 beneficiarios\n\nOtras instituciones del PGE\nEfectivo: USD 13.722.349,5 — 264 beneficiarios\nBonos del Estado: USD 21.578.217,50 — 456 beneficiarios"
+   ],
+   "nudos": [
+    "Limitada asignación presupuestaria causa retrasos en el pago de la compensación jubilar. La deuda total pendiente alcanza aproximadamente USD 657.180.200,10 para 13.827 beneficiarios (corte 19 de noviembre de 2026)."
+   ],
+   "acciones": [
+    "El Ministerio de Trabajo y Desarrollo Humano mantiene gestiones permanentes ante el Ministerio de Desarrollo Económico y Productivo para lograr la asignación de un presupuesto superior al de ejercicios fiscales anteriores, con el propósito de ampliar la cobertura de beneficiarios, reducir la deuda acumulada, garantizar la sostenibilidad y continuidad de los pagos correspondientes a la compensación jubilar."
+   ]
+  },
+  {
    "nombre": "FORTALECIMIENTO DE LOS SERVICIOS CORRESPONSABILIDAD Y GESTIÓN OPERATIVA PARA LA ATENCIÓN A PERSONAS CON DISCAPACIDAD",
    "cup": "102800000.0000.391027",
    "objetivo": "Implementar y diversificar los servicios de atención y protección a personas con discapacidad y personas cuidadoras de personas con discapacidad atendidas por el Ministerio de Trabajo y Desarrollo Humano (MTDH) basado en el modelo social de atención para promover una vida autónoma e independiente con la participación activa de la familia y redes de apoyo.",
@@ -233,16 +273,16 @@
    "avance_fisico": 23.05,
    "codificado": 4417087.21,
    "certificado": 196849.51,
-   "compromiso": 3795245.1,
-   "devengado": 3306489.98,
-   "disponible": 416584.16,
-   "pct_ejecucion": 74.86,
+   "compromiso": 3847410.01,
+   "devengado": 3358654.89,
+   "disponible": 364419.25,
+   "pct_ejecucion": 76.04,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 670933.65,
-     "devengado": 317588.11
+     "devengado": 369753.02
     },
     {
      "grupo": "73",
@@ -285,16 +325,16 @@
    "avance_fisico": 2.7,
    "codificado": 4088622.47,
    "certificado": 1278126.96,
-   "compromiso": 806694.98,
-   "devengado": 386770.97,
-   "disponible": 2003800.53,
+   "compromiso": 806834.59,
+   "devengado": 386910.58,
+   "disponible": 2003660.92,
    "pct_ejecucion": 9.46,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 189559.9,
-     "devengado": 61522.62
+     "devengado": 61662.23
     },
     {
      "grupo": "73",
@@ -379,16 +419,16 @@
    "avance_fisico": 20.7,
    "codificado": 1699716.49,
    "certificado": 45203.88,
-   "compromiso": 761059.24,
-   "devengado": 753214.84,
-   "disponible": 585029.21,
-   "pct_ejecucion": 44.31,
+   "compromiso": 850907.29,
+   "devengado": 843062.89,
+   "disponible": 495181.16,
+   "pct_ejecucion": 49.6,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 992318.28,
-     "devengado": 736942.62
+     "devengado": 825610.77
     },
     {
      "grupo": "73",
@@ -406,7 +446,7 @@
      "grupo": "99",
      "descripcion": "Otros pasivos",
      "codificado": 1179.9,
-     "devengado": 0.0
+     "devengado": 1179.9
     }
    ],
    "logros": [
@@ -443,16 +483,16 @@
    "avance_fisico": 7.93,
    "codificado": 1345341.1,
    "certificado": 12441.0,
-   "compromiso": 1301394.99,
-   "devengado": 1287514.79,
-   "disponible": 31505.11,
-   "pct_ejecucion": 95.7,
+   "compromiso": 1312980.98,
+   "devengado": 1299100.78,
+   "disponible": 19919.12,
+   "pct_ejecucion": 96.56,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 93048.34,
-     "devengado": 61543.23
+     "devengado": 73129.22
     },
     {
      "grupo": "73",
@@ -533,46 +573,6 @@
    ]
   },
   {
-   "nombre": "PROYECTO DE GESTIÓN DEL SUBSISTEMA DE EMPLEO EN EL SERVICIO PÚBLICO",
-   "cup": "113150000.0000.388033",
-   "objetivo": "Mejorar la calidad de los servicios prestados por las instituciones de la Función Ejecutiva, otras funciones del Estado y entidades creadas por la Constitución o la ley.",
-   "monto_total": 1918278698.33,
-   "fecha_inicio": "2023-01-01",
-   "fecha_fin": "2026-12-31",
-   "ejecutado_historico": 704002141.93,
-   "pct_ejecucion_historica": 36.7,
-   "avance_fisico": 12.17,
-   "codificado": 530163.29,
-   "certificado": 0.0,
-   "compromiso": 500698.8,
-   "devengado": 500698.8,
-   "disponible": 29464.49,
-   "pct_ejecucion": 94.44,
-   "grupos_gasto": [
-    {
-     "grupo": "71",
-     "descripcion": "Gastos en personal para inversión",
-     "codificado": 528001.27,
-     "devengado": 498536.78
-    },
-    {
-     "grupo": "99",
-     "descripcion": "Otros pasivos",
-     "codificado": 2162.02,
-     "devengado": 2162.02
-    }
-   ],
-   "logros": [
-    "5.012 ex servidores o ex trabajadores beneficiados por un monto de $242.599.646,89, desglosados de la siguiente manera:\n\nMinisterio de Educación, Deporte y Cultura\nEfectivo: USD 60.603.148,67 — 1.456 beneficiarios\nBonos del Estado: USD 114.133.877,50 — 2.275 beneficiarios\n\nMinisterio de Salud Pública\nEfectivo: USD 30.296.453,72 — 517 beneficiarios\nBonos del Estado: USD 2.265.600,00 — 44 beneficiarios\n\nOtras instituciones del PGE\nEfectivo: USD 13.722.349,5 — 264 beneficiarios\nBonos del Estado: USD 21.578.217,50 — 456 beneficiarios"
-   ],
-   "nudos": [
-    "Limitada asignación presupuestaria causa retrasos en el pago de la compensación jubilar. La deuda total pendiente alcanza aproximadamente USD 657.180.200,10 para 13.827 beneficiarios (corte 19 de noviembre de 2026)."
-   ],
-   "acciones": [
-    "El Ministerio de Trabajo y Desarrollo Humano mantiene gestiones permanentes ante el Ministerio de Desarrollo Económico y Productivo para lograr la asignación de un presupuesto superior al de ejercicios fiscales anteriores, con el propósito de ampliar la cobertura de beneficiarios, reducir la deuda acumulada, garantizar la sostenibilidad y continuidad de los pagos correspondientes a la compensación jubilar."
-   ]
-  },
-  {
    "nombre": "IMPLEMENTACIÓN DE ENTORNOS SEGUROS Y PROTECTORES EN LA ATENCIÓN DEL SERVICIO DE DESARROLLO INFANTIL INTEGRAL A…",
    "cup": "102800000.0000.387203",
    "objetivo": "Mejorar la calidad de la atención directa en Desarrollo Infantil, de niñas y niños de 12 a 36 meses de edad en sectores vulnerables mediante la implementación de espacios seguros y protectores con mobiliario especializados.",
@@ -632,17 +632,17 @@
    "pct_ejecucion_historica": 54.12,
    "avance_fisico": 3.58,
    "codificado": 242675.05,
-   "certificado": 3115.0,
-   "compromiso": 151129.95,
-   "devengado": 133476.2,
-   "disponible": 88430.1,
-   "pct_ejecucion": 55.0,
+   "certificado": 0.0,
+   "compromiso": 156374.94,
+   "devengado": 138721.19,
+   "disponible": 86300.11,
+   "pct_ejecucion": 57.16,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 63942.02,
-     "devengado": 43415.49
+     "devengado": 48660.48
     },
     {
      "grupo": "73",
@@ -776,16 +776,16 @@
    "avance_fisico": 12.55,
    "codificado": 115926.18,
    "certificado": 14.49,
-   "compromiso": 80615.63,
-   "devengado": 80615.63,
-   "disponible": 35296.06,
-   "pct_ejecucion": 69.54,
+   "compromiso": 97019.96,
+   "devengado": 97019.96,
+   "disponible": 18891.73,
+   "pct_ejecucion": 83.69,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 113529.5,
-     "devengado": 80390.12
+     "devengado": 96794.45
     },
     {
      "grupo": "73",
