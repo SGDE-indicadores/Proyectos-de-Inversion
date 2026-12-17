@@ -1,9 +1,9 @@
 window.DATOS_INVERSION = {
- "fecha_corte": "2026-12-16",
- "fecha_corte_texto": "16 de diciembre de 2026",
+ "fecha_corte": "2026-12-17",
+ "fecha_corte_texto": "17 de diciembre de 2026",
  "corte_avance_fisico": "III trimestre 2026",
  "ejercicio_fiscal": 2026,
- "generado": "2026-12-16 11:22",
+ "generado": "2026-12-17 10:38",
  "proyectos": [
   {
    "nombre": "MECANISMO PARA EL FORTALECIMIENTO DE CAPACIDADES Y POTENCIALIDADES PARA LA JUVENTUD JÓVENES EN ACCIÓN",
@@ -17,16 +17,16 @@ window.DATOS_INVERSION = {
    "avance_fisico": 8.63,
    "codificado": 653626682.51,
    "certificado": 4581.04,
-   "compromiso": 631806626.16,
-   "devengado": 631800927.72,
-   "disponible": 17214779.5,
-   "pct_ejecucion": 96.66,
+   "compromiso": 633330989.08,
+   "devengado": 633325290.64,
+   "disponible": 15688634.28,
+   "pct_ejecucion": 96.89,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 100577.71,
-     "devengado": 71266.4
+     "devengado": 72429.32
     },
     {
      "grupo": "73",
@@ -38,7 +38,7 @@ window.DATOS_INVERSION = {
      "grupo": "78",
      "descripcion": "Transferencias y donaciones para inversión",
      "codificado": 653434400.0,
-     "devengado": 631654800.0
+     "devengado": 633178000.0
     },
     {
      "grupo": "84",
@@ -80,16 +80,16 @@ window.DATOS_INVERSION = {
    "avance_fisico": 41.12,
    "codificado": 8480060.99,
    "certificado": 107343.0,
-   "compromiso": 7300395.62,
-   "devengado": 7002504.75,
-   "disponible": 862879.9,
-   "pct_ejecucion": 82.58,
+   "compromiso": 7580268.75,
+   "devengado": 7282377.88,
+   "disponible": 583006.77,
+   "pct_ejecucion": 85.88,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 4392030.5,
-     "devengado": 3694929.99
+     "devengado": 3974803.12
     },
     {
      "grupo": "73",
@@ -132,16 +132,16 @@ window.DATOS_INVERSION = {
    "avance_fisico": 74.39,
    "codificado": 8004373.74,
    "certificado": 5000.0,
-   "compromiso": 6260528.63,
-   "devengado": 6260528.63,
-   "disponible": 1738845.11,
-   "pct_ejecucion": 78.21,
+   "compromiso": 6748235.49,
+   "devengado": 6748235.49,
+   "disponible": 1251138.25,
+   "pct_ejecucion": 84.31,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 7999372.74,
-     "devengado": 6260528.63
+     "devengado": 6748235.49
     },
     {
      "grupo": "73",
@@ -185,16 +185,16 @@ window.DATOS_INVERSION = {
    "avance_fisico": 7.34,
    "codificado": 5632873.47,
    "certificado": 420617.28,
-   "compromiso": 3897063.0,
-   "devengado": 3067362.48,
-   "disponible": 899405.91,
-   "pct_ejecucion": 54.45,
+   "compromiso": 3932671.19,
+   "devengado": 3102970.67,
+   "disponible": 863797.72,
+   "pct_ejecucion": 55.09,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 722809.37,
-     "devengado": 590433.53
+     "devengado": 626041.72
     },
     {
      "grupo": "73",
@@ -235,7 +235,7 @@ window.DATOS_INVERSION = {
    "certificado": 0.0,
    "compromiso": 508287.78,
    "devengado": 508287.78,
-   "disponible": 4021875.51,
+   "disponible": 3021875.51,
    "pct_ejecucion": 11.22,
    "grupos_gasto": [
     {
@@ -273,16 +273,16 @@ window.DATOS_INVERSION = {
    "avance_fisico": 23.05,
    "codificado": 4417087.21,
    "certificado": 196849.51,
-   "compromiso": 3847410.01,
-   "devengado": 3358654.89,
-   "disponible": 364419.25,
-   "pct_ejecucion": 76.04,
+   "compromiso": 3897048.98,
+   "devengado": 3408293.86,
+   "disponible": 314780.28,
+   "pct_ejecucion": 77.16,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 670933.65,
-     "devengado": 369753.02
+     "devengado": 419391.99
     },
     {
      "grupo": "73",
@@ -419,16 +419,16 @@ window.DATOS_INVERSION = {
    "avance_fisico": 20.7,
    "codificado": 1699716.49,
    "certificado": 45203.88,
-   "compromiso": 850907.29,
-   "devengado": 843062.89,
-   "disponible": 495181.16,
-   "pct_ejecucion": 49.6,
+   "compromiso": 886745.99,
+   "devengado": 878901.59,
+   "disponible": 459342.46,
+   "pct_ejecucion": 51.71,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 992318.28,
-     "devengado": 825610.77
+     "devengado": 861449.47
     },
     {
      "grupo": "73",
@@ -483,16 +483,16 @@ window.DATOS_INVERSION = {
    "avance_fisico": 7.93,
    "codificado": 1345341.1,
    "certificado": 12441.0,
-   "compromiso": 1312980.98,
-   "devengado": 1299100.78,
-   "disponible": 19919.12,
-   "pct_ejecucion": 96.56,
+   "compromiso": 1313122.91,
+   "devengado": 1299242.71,
+   "disponible": 19777.19,
+   "pct_ejecucion": 96.57,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 93048.34,
-     "devengado": 73129.22
+     "devengado": 73271.15
     },
     {
      "grupo": "73",
@@ -632,17 +632,17 @@ window.DATOS_INVERSION = {
    "pct_ejecucion_historica": 54.12,
    "avance_fisico": 3.58,
    "codificado": 242675.05,
-   "certificado": 0.0,
-   "compromiso": 156374.94,
-   "devengado": 138721.19,
-   "disponible": 86300.11,
-   "pct_ejecucion": 57.16,
+   "certificado": 4.0,
+   "compromiso": 156984.65,
+   "devengado": 139330.9,
+   "disponible": 85686.4,
+   "pct_ejecucion": 57.41,
    "grupos_gasto": [
     {
      "grupo": "71",
      "descripcion": "Gastos en personal para inversión",
      "codificado": 63942.02,
-     "devengado": 48660.48
+     "devengado": 49270.19
     },
     {
      "grupo": "73",
@@ -687,10 +687,10 @@ window.DATOS_INVERSION = {
    "avance_fisico": 11.86,
    "codificado": 196468.86,
    "certificado": 9220.38,
-   "compromiso": 57975.2,
-   "devengado": 57975.2,
-   "disponible": 129273.28,
-   "pct_ejecucion": 29.51,
+   "compromiso": 60958.75,
+   "devengado": 60958.75,
+   "disponible": 126289.73,
+   "pct_ejecucion": 31.03,
    "grupos_gasto": [
     {
      "grupo": "71",
@@ -708,7 +708,7 @@ window.DATOS_INVERSION = {
      "grupo": "99",
      "descripcion": "Otros pasivos",
      "codificado": 87533.7,
-     "devengado": 47449.19
+     "devengado": 50432.74
     }
    ],
    "logros": [
@@ -872,10 +872,10 @@ window.DATOS_INVERSION = {
    "avance_fisico": 0.0,
    "codificado": 3818.19,
    "certificado": 0.0,
-   "compromiso": 3257.18,
-   "devengado": 3257.18,
-   "disponible": 561.01,
-   "pct_ejecucion": 85.31,
+   "compromiso": 3466.48,
+   "devengado": 3466.48,
+   "disponible": 351.71,
+   "pct_ejecucion": 90.79,
    "grupos_gasto": [],
    "logros": [],
    "nudos": [],
