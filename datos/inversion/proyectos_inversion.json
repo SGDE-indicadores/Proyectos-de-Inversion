@@ -1,9 +1,9 @@
 {
- "fecha_corte": "2026-12-23",
- "fecha_corte_texto": "23 de diciembre de 2026",
+ "fecha_corte": "2026-12-24",
+ "fecha_corte_texto": "24 de diciembre de 2026",
  "corte_avance_fisico": "III trimestre 2026",
  "ejercicio_fiscal": 2026,
- "generado": "2026-12-23 09:57",
+ "generado": "2026-12-24 13:03",
  "proyectos": [
   {
    "nombre": "MECANISMO PARA EL FORTALECIMIENTO DE CAPACIDADES Y POTENCIALIDADES PARA LA JUVENTUD JÓVENES EN ACCIÓN",
@@ -632,10 +632,10 @@
    "pct_ejecucion_historica": 54.12,
    "avance_fisico": 3.58,
    "codificado": 242675.05,
-   "certificado": 4.0,
+   "certificado": 5.0,
    "compromiso": 160860.54,
    "devengado": 143206.79,
-   "disponible": 81810.51,
+   "disponible": 81809.51,
    "pct_ejecucion": 59.01,
    "grupos_gasto": [
     {
