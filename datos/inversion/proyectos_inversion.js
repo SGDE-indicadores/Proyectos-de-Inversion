@@ -1,9 +1,9 @@
 window.DATOS_INVERSION = {
- "fecha_corte": "2026-12-24",
- "fecha_corte_texto": "24 de diciembre de 2026",
+ "fecha_corte": "2026-12-28",
+ "fecha_corte_texto": "28 de diciembre de 2026",
  "corte_avance_fisico": "III trimestre 2026",
  "ejercicio_fiscal": 2026,
- "generado": "2026-12-24 13:03",
+ "generado": "2026-12-28 10:22",
  "proyectos": [
   {
    "nombre": "MECANISMO PARA EL FORTALECIMIENTO DE CAPACIDADES Y POTENCIALIDADES PARA LA JUVENTUD JÓVENES EN ACCIÓN",
@@ -106,7 +106,7 @@ window.DATOS_INVERSION = {
    ],
    "logros": [
     "Según fuente infoDH con corte a noviembre de 2026 el proyecto E.D.A.S. brinda atención integral a 54.724 Personas Adultas Mayores (PAM), priorizando a quienes se encuentran en situación de pobreza, extrema pobreza y vulnerabilidad, mediante unidades de atención directa y convenios de cooperación técnica y económica, promoviendo la equidad territorial, la reducción de brechas de cobertura y atención, y el ejercicio efectivo de los derechos de esta población prioritaria.",
-    "Al 31 de julio de 2026, el proyecto registró una ejecución presupuestaria del 47%. No obstante, como resultado del proceso de fusión Ministerial y la actualización de la codificación presupuestaria, al 23 de diciembre de 2026 la ejecución se sitúa en el 89,15%.",
+    "Al 31 de julio de 2026, el proyecto registró una ejecución presupuestaria del 47%. No obstante, como resultado del proceso de fusión Ministerial y la actualización de la codificación presupuestaria, al 28 de diciembre de 2026 la ejecución se sitúa en el 89,15%.",
     "A la fecha existe un avance de metas programadas del proyecto del 41.65%"
    ],
    "nudos": [
